@@ -335,7 +335,7 @@ def collect_tle(now, norads):
 
 STATION_KEYS = ("id", "name", "lat", "lng", "altitude", "min_horizon", "qthlocator", "antenna", "created", "last_seen",
                 "observations", "future_observations", "client_version", "success_rate", "is_connected", "is_available",
-                "testing", "status", "image")
+                "testing", "status")
 
 
 def station_item(o):
