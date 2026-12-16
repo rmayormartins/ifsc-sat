@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Coletor do IFSC-sat.
+"""Coletor do ifsc-sat.
 
 Le satellites.json, consulta a SatNOGS Network (e o SatNOGS DB, se houver
 token), baixa os quadros demodulados e grava data/<norad>.json para o

@@ -1,6 +1,6 @@
-# IFSC-sat
+# ifsc-sat
 
-Página: https://rmayormartins.github.io/IFSC-sat/
+Página: https://rmayormartins.github.io/ifsc-sat/
 
 Versão do IFSC do [spacelab-dashboard](https://github.com/rmayormartins/spacelab-dashboard) (a partir da v1.2.0), com as mesmas funções e a identidade verde do [ifsc-sdr](https://github.com/rmayormartins/ifsc-sdr).
 
@@ -10,11 +10,11 @@ Author Ramon Mayor Martins, Ph.D. // @rmayormartins // IFSC SJ - Área de Teleco
 
 ## Publicar
 
-1. Crie o repositório `IFSC-sat` e envie todo o conteúdo desta pasta (incluindo `.github/`).
+1. Crie o repositório `ifsc-sat` e envie todo o conteúdo desta pasta (incluindo `.github/`).
 2. Settings > Pages > Deploy from a branch > `main` / root.
 3. O workflow já declara `contents: write`. Se o push do coletor for negado, confira Settings > Actions > General > Workflow permissions > Read and write.
 4. Actions > `coletar-satnogs` > Run workflow. Depois ele roda pelo agendamento do GitHub (duas vezes por hora no arquivo), mas o GitHub trata esse agendamento como melhor esforço: em horários de carga as execuções atrasam ou são puladas. O botão Run workflow força uma coleta a qualquer momento.
-5. Abra `https://<usuario>.github.io/IFSC-sat/`.
+5. Abra `https://<usuario>.github.io/ifsc-sat/`.
 
 ## Arquivos
 
@@ -75,7 +75,7 @@ Parâmetros de URL: `?sats=60237,59112&station=<id>`. No `satellites.json`, `tle
 
 ## Proxy
 
-O IFSC-sat usa o mesmo Worker do spacelab-dashboard: as duas páginas têm a mesma origem (`https://rmayormartins.github.io`), que ele já libera. Não é preciso publicar outro.
+O ifsc-sat usa o mesmo Worker do spacelab-dashboard: as duas páginas têm a mesma origem (`https://rmayormartins.github.io`), que ele já libera. Não é preciso publicar outro.
 
 As APIs do SatNOGS (Network e DB) não liberam chamadas de outros sites (CORS), então o painel passa por um Worker no Cloudflare: o código está em `worker/worker.js` (só aceita destinos do SatNOGS e do archive.org e só atende este site) e o endereço fica no campo `proxy` do `satellites.json`. Imagens, waterfalls, áudios e quadros vêm direto do armazenamento, sem proxy. Os LEDs do topo e o botão "testar enlaces" mostram o que passou; sem proxy, o coletor do repositório continua funcionando.
 
