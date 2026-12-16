@@ -1,6 +1,7 @@
 {
   "proxy": "https://satnogs-proxy.rmayormartins.workers.dev/",
   "station": null,
+  "my_station": 389,
   "days": 14,
   "max_frames": 300,
   "max_pages": 4,

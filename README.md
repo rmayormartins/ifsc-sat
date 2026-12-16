@@ -26,8 +26,15 @@ Author Ramon Mayor Martins, Ph.D. // @rmayormartins // IFSC SJ - Área de Teleco
 | `.github/workflows/collect.yml` | Agenda o coletor e faz commit de `data/` |
 | `worker/worker.js` | Proxy no Cloudflare para as APIs do SatNOGS |
 | `data/<norad>.json` | Quadros (`frames`) e produtos das últimas 60 observações (`obs`: imagens da estação, waterfall, áudio) |
+| `data/station.json` | Situação, agenda e observações da estação do campo `my_station` |
 | `data/catalog.json`, `data/stations.json` | Catálogo com transmissores ativos e país de cada estação |
 | `data/tle.json` | TLEs para passagens e Doppler (SatNOGS DB, com o Celestrak para os satélites do `satellites.json` e do `tle_extra` que faltarem), renovadas a cada 12 h |
+
+## Estação IFSC
+
+O atalho **ESTAÇÃO IFSC** abre a seção ESTACAO_IFSC(0), com a situação, a agenda das próximas 12 h e as observações da nossa estação no SatNOGS. Dali dá para ver waterfall, imagens e áudio, e mandar os quadros dela para a cascata de decodificação. Link direto: https://rmayormartins.github.io/ifsc-sat/#estacao
+
+O número da estação fica em `my_station` no `satellites.json` (hoje 389). Se a estação for cadastrada com outro número, basta trocar ali. Não confunda com o campo `station`, que limita o coletor inteiro a uma estação.
 
 ## Motores de decodificação
 

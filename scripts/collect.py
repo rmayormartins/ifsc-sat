@@ -333,6 +333,52 @@ def collect_tle(now, norads):
     print(f"TLE: {len(out)} satelites", flush=True)
 
 
+STATION_KEYS = ("id", "name", "lat", "lng", "altitude", "min_horizon", "qthlocator", "antenna", "created", "last_seen",
+                "observations", "future_observations", "client_version", "success_rate", "is_connected", "is_available",
+                "testing", "status", "image")
+
+
+def station_item(o):
+    """Observacao resumida para a secao ESTACAO_IFSC do painel (os mesmos campos que a pagina monta ao vivo)."""
+    urls = [d.get("payload_demod") for d in o.get("demoddata") or [] if d.get("payload_demod")]
+    frames = [u for u in urls if not SKIP_EXT.search(u)]
+    return {"id": o.get("id"), "t": o.get("start"), "end": o.get("end"), "gs": o.get("ground_station"),
+            "station": o.get("station_name") or "", "norad": o.get("norad_cat_id"), "tle": tle_name(o.get("tle0")),
+            "mode": o.get("transmitter_mode") or "", "desc": o.get("transmitter_description") or "",
+            "freq": o.get("observation_frequency") or o.get("transmitter_downlink_low"), "el": o.get("max_altitude"),
+            "status": o.get("status") or "unknown", "wf": o.get("waterfall"), "audio": o.get("payload"),
+            "arch": o.get("archive_url"), "img": [u for u in urls if IMG_EXT.search(u)][:6], "fr": frames[:40], "nfr": len(frames)}
+
+
+def collect_my_station(now, sid):
+    """Grava data/station.json: situacao, agenda de 12 h e observacoes recentes da estacao do site (campo my_station)."""
+    body, _ = http(f"{NET}/stations/{sid}/?format=json")
+    st = json.loads(body)
+    st = st[0] if isinstance(st, list) else st
+    later = (datetime.now(timezone.utc) + timedelta(hours=12)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rows = {}
+    for window in ({"start": now, "end": later}, {"end": now}):
+        url, pages = f"{NET}/observations/?{urllib.parse.urlencode({'format': 'json', 'ground_station': sid, **window})}", 0
+        while url and pages < 3:
+            body, headers = http(url)
+            page = json.loads(body)
+            page = page if isinstance(page, list) else page.get("results", [])
+            for o in page:
+                if o.get("ground_station") == sid and o.get("id"):  # a API ignora em silencio filtros que nao conhece
+                    rows[o["id"]] = station_item(o)
+            pages += 1
+            url = next_link(headers)
+            time.sleep(0.4)
+    out = {"id": sid, "station": {k: st.get(k) for k in STATION_KEYS},
+           "obs": sorted(rows.values(), key=lambda p: p["t"] or "", reverse=True)}
+    path = os.path.join(DATA, "station.json")
+    old = load(path, {})
+    if {k: old.get(k) for k in out} != out:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump({"updated": now, **out}, f, separators=(",", ":"), ensure_ascii=False)
+    print(f"estacao {sid} ({st.get('name')}): {st.get('status')}, {len(rows)} observacoes", flush=True)
+
+
 def main():
     cfg = load(os.path.join(ROOT, "satellites.json"), None)
     if not cfg:
@@ -434,6 +480,11 @@ def main():
         collect_tle(now, [s.get("norad") for s in cfg.get("satellites", []) if s.get("norad")] + list(cfg.get("tle_extra", [])))
     except Exception as e:
         note("warning", f"TLE falhou: {explain(e)}")
+    if cfg.get("my_station"):
+        try:
+            collect_my_station(now, int(cfg["my_station"]))
+        except Exception as e:
+            note("warning", f"estacao {cfg['my_station']} falhou: {explain(e)}")
     old_index = load(os.path.join(DATA, "index.json"), {})
     if old_index.get("satellites") != index:
         with open(os.path.join(DATA, "index.json"), "w", encoding="utf-8") as f:
