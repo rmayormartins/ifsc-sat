@@ -1,0 +1,29 @@
+{
+ "updated": "2026-12-16T01:29:39Z",
+ "satellites": [
+  {
+   "norad": 60237,
+   "name": "GRBBeta",
+   "frames": 300,
+   "obs": 60,
+   "last": "2026-12-16T00:41:04Z",
+   "updated": "2026-12-16T01:29:39Z"
+  },
+  {
+   "norad": 59112,
+   "name": "SONATE-2",
+   "frames": 300,
+   "obs": 60,
+   "last": "2026-12-15T15:29:07Z",
+   "updated": "2026-12-16T01:29:39Z"
+  },
+  {
+   "norad": 44885,
+   "name": "FloripaSat-1",
+   "frames": 6,
+   "obs": 60,
+   "last": "2026-05-17T12:07:03Z",
+   "updated": "2026-11-17T14:16:53Z"
+  }
+ ]
+}

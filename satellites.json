@@ -1,0 +1,32 @@
+{
+  "proxy": "https://satnogs-proxy.rmayormartins.workers.dev/",
+  "station": null,
+  "days": 14,
+  "max_frames": 300,
+  "max_pages": 4,
+  "only_good": true,
+  "satellites": [
+    {
+      "norad": 60237,
+      "name": "GRBBeta"
+    },
+    {
+      "norad": 59112,
+      "name": "SONATE-2"
+    },
+    {
+      "norad": 44885,
+      "name": "FloripaSat-1",
+      "days": 0
+    }
+  ],
+  "tle_extra": [
+    25544,
+    33591,
+    28654,
+    25338,
+    39086,
+    43689,
+    38771
+  ]
+}
