@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:00:38Z",
+ "updated": "2026-12-24T21:50:35Z",
  "satellites": [
   {
    "norad": 60237,
@@ -189,9 +189,9 @@
    "norad": 27607,
    "name": "SaudiSat-1C (SO-50)",
    "frames": 0,
-   "obs": 50,
+   "obs": 52,
    "last": null,
-   "updated": "2026-12-24T21:00:38Z"
+   "updated": "2026-12-24T21:50:35Z"
   },
   {
    "norad": 35933,
@@ -229,17 +229,17 @@
    "norad": 40014,
    "name": "BUGSAT-1",
    "frames": 57,
-   "obs": 36,
+   "obs": 37,
    "last": "2026-12-24T02:46:35Z",
-   "updated": "2026-12-24T21:00:38Z"
+   "updated": "2026-12-24T21:50:35Z"
   },
   {
    "norad": 27848,
    "name": "CUBESAT XI-IV",
-   "frames": 118,
-   "obs": 50,
+   "frames": 119,
+   "obs": 51,
    "last": "2026-12-24T16:59:37Z",
-   "updated": "2026-12-24T21:00:38Z"
+   "updated": "2026-12-24T21:50:35Z"
   },
   {
    "norad": 28895,
