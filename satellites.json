@@ -4,8 +4,24 @@
   "my_station": 389,
   "days": 14,
   "max_frames": 300,
-  "max_pages": 4,
+  "max_pages": 2,
   "only_good": true,
+  "tle_extra": [
+    25544,
+    33591,
+    28654,
+    25338,
+    39086,
+    43689,
+    38771
+  ],
+  "max_fetch": 300,
+  "settle_hours": 6,
+  "history": {
+    "days": 90,
+    "pages": 4,
+    "frames_per_obs": 60
+  },
   "satellites": [
     {
       "norad": 60237,
@@ -16,18 +32,142 @@
       "name": "SONATE-2"
     },
     {
+      "norad": 39444,
+      "name": "FUNcube-1 (AO-73)"
+    },
+    {
+      "norad": 25544,
+      "name": "ISS"
+    },
+    {
+      "norad": 43803,
+      "name": "JY1Sat"
+    },
+    {
+      "norad": 57172,
+      "name": "UmKA-1"
+    },
+    {
+      "norad": 57175,
+      "name": "CUBEBEL-2"
+    },
+    {
+      "norad": 62391,
+      "name": "LASARsat"
+    },
+    {
+      "norad": 62394,
+      "name": "CroCube"
+    },
+    {
+      "norad": 64880,
+      "name": "Geoscan-1"
+    },
+    {
+      "norad": 64890,
+      "name": "Geoscan-2"
+    },
+    {
+      "norad": 66778,
+      "name": "Foresail-1p"
+    },
+    {
+      "norad": 67291,
+      "name": "QMR-KWT 2"
+    },
+    {
+      "norad": 69015,
+      "name": "FrontierSat"
+    },
+    {
+      "norad": 101101,
+      "name": "UNNE-1B"
+    },
+    {
+      "norad": 61746,
+      "name": "Colibri-S"
+    },
+    {
+      "norad": 40931,
+      "name": "LAPAN-A2"
+    },
+    {
+      "norad": 63217,
+      "name": "TEVEL2-1"
+    },
+    {
+      "norad": 63235,
+      "name": "OTP-2"
+    },
+    {
+      "norad": 63251,
+      "name": "UVSQ-SAT-NG"
+    },
+    {
+      "norad": 68446,
+      "name": "HADES-SA"
+    },
+    {
+      "norad": 46494,
+      "name": "NORBI"
+    },
+    {
+      "norad": 44881,
+      "name": "CAS-6 (TO-108)"
+    },
+    {
+      "norad": 27607,
+      "name": "SaudiSat-1C (SO-50)"
+    },
+    {
+      "norad": 35933,
+      "name": "BEESAT"
+    },
+    {
+      "norad": 39446,
+      "name": "UWE-3"
+    },
+    {
+      "norad": 39428,
+      "name": "DELFI-N3XT"
+    },
+    {
+      "norad": 40012,
+      "name": "UNISAT-6"
+    },
+    {
+      "norad": 40014,
+      "name": "BUGSAT-1"
+    },
+    {
+      "norad": 27848,
+      "name": "CUBESAT XI-IV"
+    },
+    {
+      "norad": 28895,
+      "name": "CUBESAT XI-V"
+    },
+    {
+      "norad": 32785,
+      "name": "CUTE-1.7+APD II"
+    },
+    {
+      "norad": 41789,
+      "name": "ALSAT 1N"
+    },
+    {
+      "norad": 43017,
+      "name": "FOX-1B"
+    },
+    {
+      "norad": 26931,
+      "name": "PCSAT"
+    },
+    {
       "norad": 44885,
       "name": "FloripaSat-1",
-      "days": 0
+      "days": 0,
+      "max_pages": 1
     }
-  ],
-  "tle_extra": [
-    25544,
-    33591,
-    28654,
-    25338,
-    39086,
-    43689,
-    38771
   ]
 }
