@@ -48,3 +48,5 @@
 {"obs":15674838,"t":"2026-12-17T12:58:59Z","gs":754,"mode":"CW","published":1,"read":1,"final":true,"got":"2026-12-24T21:00:38Z"}
 {"obs":15666762,"t":"2026-12-17T05:04:48Z","gs":3855,"mode":"CW","published":0,"read":0,"final":true,"got":"2026-12-24T21:00:38Z"}
 {"obs":15671518,"t":"2026-12-17T05:03:53Z","gs":1696,"mode":"CW","published":1,"read":1,"final":true,"got":"2026-12-24T21:00:38Z"}
+{"obs":15731779,"t":"2026-12-24T16:17:28Z","gs":431,"mode":"CW","published":2,"read":2,"final":true,"station":"PE0SAT-11","el":37.904650006160416,"baud":19.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/24/16/15731779/satnogs_15731779_2026-12-24T16-17-28.ogg","wf":true,"img":0,"got":"2026-12-24T21:20:19Z"}
+{"obs":15731788,"t":"2026-12-24T16:17:28Z","gs":2173,"mode":"CW","published":3,"read":3,"final":true,"station":"PE0SAT-21","el":37.904650006160416,"baud":19.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/24/16/15731788/satnogs_15731788_2026-12-24T16-17-28.ogg","wf":true,"img":0,"got":"2026-12-24T21:20:19Z"}
