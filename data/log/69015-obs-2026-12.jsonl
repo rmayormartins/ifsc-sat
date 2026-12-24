@@ -98,3 +98,14 @@
 {"obs":15713837,"t":"2026-12-24T08:14:56Z","gs":2968,"mode":"FSK AX.100 Mode 5","published":427,"read":60,"final":true,"station":"UX5UL","el":58.83256004302487,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/24/8/15713837/satnogs_15713837_2026-12-24T08-14-56.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15713809,"t":"2026-12-24T08:14:46Z","gs":1710,"mode":"FSK AX.100 Mode 5","published":230,"read":60,"final":true,"station":"EU1AEM","el":72.92783158254193,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/24/8/15713809/satnogs_15713809_2026-12-24T08-14-46.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15713890,"t":"2026-12-24T08:14:15Z","gs":4460,"mode":"FSK AX.100 Mode 5","published":29,"read":29,"final":true,"station":"Sofia SAT Club - Bay Ivan","el":54.763491755130566,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/24/8/15713890/satnogs_15713890_2026-12-24T08-14-15.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
+{"obs":15718940,"t":"2026-12-24T21:16:23Z","gs":5286,"mode":"FSK AX.100 Mode 5","published":40,"read":40,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718897,"t":"2026-12-24T21:15:14Z","gs":4349,"mode":"FSK AX.100 Mode 5","published":227,"read":227,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718902,"t":"2026-12-24T21:14:55Z","gs":4460,"mode":"FSK AX.100 Mode 5","published":32,"read":32,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718862,"t":"2026-12-24T21:14:14Z","gs":3282,"mode":"FSK AX.100 Mode 5","published":140,"read":1,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718854,"t":"2026-12-24T21:11:53Z","gs":2968,"mode":"FSK AX.100 Mode 5","published":458,"read":0,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718887,"t":"2026-12-24T21:11:51Z","gs":3951,"mode":"FSK AX.100 Mode 5","published":40,"read":0,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718884,"t":"2026-12-24T21:11:51Z","gs":3925,"mode":"FSK AX.100 Mode 5","published":54,"read":0,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718881,"t":"2026-12-24T21:10:48Z","gs":3856,"mode":"FSK AX.100 Mode 5","published":997,"read":0,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718882,"t":"2026-12-24T21:10:31Z","gs":3918,"mode":"FSK AX.100 Mode 5","published":0,"read":0,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718833,"t":"2026-12-24T21:09:57Z","gs":1710,"mode":"FSK AX.100 Mode 5","published":192,"read":0,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15718847,"t":"2026-12-24T21:09:21Z","gs":2729,"mode":"FSK AX.100 Mode 5","published":83,"read":0,"final":false,"got":"2026-12-24T22:00:25Z"}
