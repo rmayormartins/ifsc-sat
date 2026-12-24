@@ -4,242 +4,242 @@
  "done": false,
  "sats": {
   "60237": {
-   "pages": 2,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIzKzE4JTNBMjclM0EzNyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=60237&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIyKzIyJTNBMDklM0E0MCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=60237&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 50,
-   "frames": 220
+   "obs": 75,
+   "frames": 320
   },
   "59112": {
-   "pages": 2,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIwKzE1JTNBMjclM0ExNCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=59112&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE5KzAyJTNBNDElM0ExMSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=59112&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 50,
-   "frames": 598
+   "obs": 75,
+   "frames": 816
   },
   "39444": {
-   "pages": 2,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE5KzA2JTNBMjMlM0EwNSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=39444&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE3KzAzJTNBNTglM0E0NSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=39444&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 50,
-   "frames": 517
+   "obs": 75,
+   "frames": 687
   },
   "25544": {
-   "pages": 2,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIxKzE2JTNBNTAlM0ExMyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=25544&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIxKzA0JTNBNTElM0EzNSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=25544&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 50,
-   "frames": 30
+   "obs": 75,
+   "frames": 43
   },
   "43803": {
-   "pages": 2,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTA5KzA3JTNBNDclM0EyNiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=43803&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTA2KzIwJTNBMDclM0ExNCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=43803&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 50,
-   "frames": 1208
+   "obs": 75,
+   "frames": 1863
   },
   "57172": {
-   "pages": 2,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIyKzIxJTNBMTklM0E1NyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=57172&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIxKzIwJTNBMDQlM0ExNiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=57172&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 50,
-   "frames": 604
+   "obs": 75,
+   "frames": 1130
   },
   "57175": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTI0KzE0JTNBMjUlM0E1OSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=57175&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIzKzA5JTNBMjIlM0E1NiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=57175&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 108
+   "obs": 75,
+   "frames": 398
   },
   "62391": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTI0KzEyJTNBMTMlM0ExNSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=62391&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIzKzAwJTNBNDklM0E0OSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=62391&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 72
+   "obs": 75,
+   "frames": 314
   },
   "62394": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIzKzE3JTNBMTQlM0EyMiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=62394&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIxKzAyJTNBMzklM0E1NiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=62394&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 81
+   "obs": 75,
+   "frames": 297
   },
   "64880": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTA4KzAzJTNBNDYlM0EwOCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=64880&start=2026-09-25T21%3A20%3A21Z&status=good",
-   "end": false,
-   "obs": 25,
-   "frames": 417
+   "pages": 3,
+   "next": null,
+   "end": true,
+   "obs": 68,
+   "frames": 856
   },
   "64890": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTAzKzEzJTNBMDQlM0E1NiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=64890&start=2026-09-25T21%3A20%3A21Z&status=good",
-   "end": false,
-   "obs": 25,
-   "frames": 372
+   "pages": 3,
+   "next": null,
+   "end": true,
+   "obs": 63,
+   "frames": 793
   },
   "66778": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE1KzA1JTNBNDklM0EyMiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=66778&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTExLTA5KzIxJTNBMjclM0ExNyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=66778&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 30
+   "obs": 75,
+   "frames": 195
   },
   "67291": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIxKzE5JTNBMDAlM0E0NSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=67291&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTExKzIxJTNBMzklM0EyOCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=67291&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 41
+   "obs": 75,
+   "frames": 142
   },
   "69015": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTI0KzE0JTNBMzMlM0ExMSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=69015&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTI0KzA5JTNBNDglM0EzMSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=69015&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 784
+   "obs": 75,
+   "frames": 2008
   },
   "101101": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=bz0xJnA9MjAyNi0xMi0yMSsyMSUzQTU3JTNBMzYlMkIwMCUzQTAw&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=101101&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE3KzA5JTNBMjElM0EyMiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=101101&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
+   "obs": 75,
    "frames": 19
   },
   "61746": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIyKzIxJTNBMzYlM0EzOCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=61746&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE3KzIxJTNBMTQlM0ExMiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=61746&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 658
+   "obs": 75,
+   "frames": 1780
   },
   "40931": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTA5KzA0JTNBMzIlM0E0MyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=40931&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTExLTIzKzAwJTNBNTclM0E1MCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=40931&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 71
+   "obs": 75,
+   "frames": 241
   },
   "63217": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIyKzA5JTNBNDklM0E1NSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=63217&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE2KzIzJTNBMTUlM0EzNiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=63217&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 259
+   "obs": 75,
+   "frames": 556
   },
   "63235": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTExLTA1KzE1JTNBMzUlM0EzMSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=63235&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTExLTAxKzA5JTNBMjAlM0EwNCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=63235&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 4
+   "obs": 75,
+   "frames": 405
   },
   "63251": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTEyKzE0JTNBNDclM0EwNSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=63251&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTExLTE4KzA5JTNBNDUlM0E1NCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=63251&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 97
+   "obs": 75,
+   "frames": 224
   },
   "68446": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIwKzIyJTNBMTklM0EzMyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=68446&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTEzKzE5JTNBMTQlM0E1MSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=68446&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
+   "obs": 75,
    "frames": 0
   },
   "46494": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTExLTE4KzA1JTNBNTElM0E1NyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=46494&start=2026-09-25T21%3A20%3A21Z&status=good",
-   "end": false,
-   "obs": 25,
-   "frames": 40
+   "pages": 2,
+   "next": null,
+   "end": true,
+   "obs": 36,
+   "frames": 56
   },
   "44881": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTExLTE3KzA5JTNBMjYlM0EyOSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=44881&start=2026-09-25T21%3A20%3A21Z&status=good",
-   "end": false,
-   "obs": 25,
-   "frames": 23
+   "pages": 2,
+   "next": null,
+   "end": true,
+   "obs": 36,
+   "frames": 30
   },
   "27607": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIyKzE0JTNBNDclM0E0NCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=27607&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE5KzE5JTNBMDAlM0EyNyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=27607&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
+   "obs": 75,
    "frames": 0
   },
   "35933": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIxKzIyJTNBNDYlM0EwNyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=35933&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 3,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTEzKzIyJTNBNDAlM0EwMSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=35933&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 179
+   "obs": 75,
+   "frames": 420
   },
   "39446": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTEzKzAwJTNBNTIlM0ExNCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=39446&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 2,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTAyKzE0JTNBMjklM0E1NiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=39446&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 28
+   "obs": 50,
+   "frames": 55
   },
   "39428": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTExLTE3KzAxJTNBMDYlM0EyMyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=39428&start=2026-09-25T21%3A20%3A21Z&status=good",
-   "end": false,
-   "obs": 25,
-   "frames": 26
+   "pages": 2,
+   "next": null,
+   "end": true,
+   "obs": 49,
+   "frames": 44
   },
   "40012": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE5KzIzJTNBNTMlM0ExOCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=40012&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 2,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE0KzEzJTNBMzMlM0EyNyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=40012&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 30
+   "obs": 50,
+   "frames": 68
   },
   "40014": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE0KzIxJTNBNTQlM0E1MCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=40014&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 2,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTA2KzA0JTNBNTUlM0E1NyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=40014&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 41
+   "obs": 50,
+   "frames": 79
   },
   "27848": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE5KzIyJTNBMTAlM0EzMyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=27848&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 2,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE4KzA2JTNBMDklM0EyMiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=27848&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 42
+   "obs": 50,
+   "frames": 118
   },
   "28895": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIxKzEyJTNBMDQlM0ExNyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=28895&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 2,
+   "next": "https://network.satnogs.org/api/observations/?cursor=bz0xJnA9MjAyNi0xMi0xOCswMSUzQTI0JTNBMzQlMkIwMCUzQTAw&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=28895&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 48
+   "obs": 50,
+   "frames": 100
   },
   "32785": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIwKzE1JTNBMjAlM0EzNCUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=32785&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 2,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTE3KzA1JTNBMDMlM0E1MyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=32785&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 47
+   "obs": 50,
+   "frames": 95
   },
   "41789": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIzKzE1JTNBMDglM0E0OSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=41789&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 2,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEyLTIyKzE0JTNBNDElM0EzNyUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=41789&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 169
+   "obs": 50,
+   "frames": 387
   },
   "43017": {
-   "pages": 1,
-   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTExLTI5KzA1JTNBMTElM0EwOSUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=43017&start=2026-09-25T21%3A20%3A21Z&status=good",
+   "pages": 2,
+   "next": "https://network.satnogs.org/api/observations/?cursor=cD0yMDI2LTEwLTI0KzIyJTNBMDUlM0E1MiUyQjAwJTNBMDA%3D&end=2026-12-24T21%3A20%3A19Z&format=json&norad_cat_id=43017&start=2026-09-25T21%3A20%3A21Z&status=good",
    "end": false,
-   "obs": 25,
-   "frames": 24
+   "obs": 50,
+   "frames": 46
   },
   "26931": {
    "pages": 1,

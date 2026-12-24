@@ -5,3 +5,17 @@
 {"t":"2026-11-22T10:43:47Z","hex":"009057c83a0c7b82b42384f40452cfa298efe021c228cc8ecf409408","obs":15499280,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:20:19Z"}
 {"t":"2026-11-18T23:35:03Z","hex":"c0eea205d5e814e317c69235da8c4c311fe57ad983740c235ab9f0d08804828902572855ae9bcdfdb522f4a0adbdda222bf433f5","obs":15472792,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:20:19Z"}
 {"t":"2026-11-17T23:35:59Z","hex":"80330717c9225eaa540427a0","obs":15459820,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:20:19Z"}
+{"t":"2026-11-17T01:07:21Z","hex":"004061a23656089965","obs":15453739,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-17T01:04:44Z","hex":"10700317be36c86a6a63bf89d44812c4a393402fd20be1f803b02aebbe99","obs":15453739,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-16T10:23:04Z","hex":"e08e23987281632dae9a4e627696cc5dfb43dd0e9966e4a9aa6da3","obs":15450863,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-16T01:02:28Z","hex":"d8a5ad1b1354ac4d2c5e615ecc3d94a432556071f31b4060a27553ac","obs":15447476,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-15T10:16:22Z","hex":"804ce24e73946950b222e2558e8de5bf83c5","obs":15444829,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-14T00:54:34Z","hex":"70580c25138fd62d9920177131cb8b536ecfa5e294","obs":15430573,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-11T09:57:27Z","hex":"ffff","obs":15420283,"gs":4272,"station":"Sofia SAT Club - Hadji Boby VHF","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-11T00:38:37Z","hex":"c02290ad41590c0a62cbcb699a3ccb0ddd47be29a454bf3edc5077465ff38d329618c4d186d23273ae31c7aab48c578a5559161ba633abaf209577cef213d2268571d962dffd4929c15d4f9bdf5191056e32521e0473846e81c59d6d5a","obs":15404210,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-09T09:48:51Z","hex":"20e45e","obs":15399965,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-09T09:50:26Z","hex":"ffff","obs":15406815,"gs":4272,"station":"Sofia SAT Club - Hadji Boby VHF","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-08T22:56:12Z","hex":"d0105d3f5d99d77240cfcd7c58d55755ca66f229c111db85759bca542d361649e12a0fd81e","obs":15399917,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-05T22:51:24Z","hex":"ffff","obs":15374584,"gs":4272,"station":"Sofia SAT Club - Hadji Boby VHF","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-05T22:50:49Z","hex":"ffff","obs":15374584,"gs":4272,"station":"Sofia SAT Club - Hadji Boby VHF","src":"net","got":"2026-12-24T21:35:43Z"}
+{"t":"2026-11-04T00:16:41Z","hex":"904bec4d93e1f81201821dfa4e743467ba7aeda989fe65642989601c9c1d230c62dc","obs":15354276,"gs":4073,"station":"Eldrún","src":"net","got":"2026-12-24T21:35:43Z"}
