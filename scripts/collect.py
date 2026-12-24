@@ -133,7 +133,7 @@ def first_page(norad, cfg):
     if cfg.get("days"):
         since = datetime.now(timezone.utc) - timedelta(days=int(cfg["days"]))
         base["start"] = since.strftime("%Y-%m-%dT%H:%M:%SZ")
-    candidates = [("satellite__norad_cat_id", norad), ("norad_cat_id", norad), ("norad", norad)]
+    candidates = [("norad_cat_id", norad), ("satellite__norad_cat_id", norad), ("norad", norad)]
     empty, ignored = None, []
     for i in range(4):
         if i == 3:
@@ -305,7 +305,7 @@ def collect_history(cfg, sats, now, deadline):
                     print("historico: tempo desta execucao acabou, continua na proxima", flush=True)
                     return False
                 url = s["next"] or f"{NET}/observations/?" + urllib.parse.urlencode(
-                    {"format": "json", "status": "good", "start": state["from"], "end": state["until"], "satellite__norad_cat_id": n})
+                    {"format": "json", "status": "good", "start": state["from"], "end": state["until"], "norad_cat_id": n})
                 try:
                     body, headers = http(url)
                 except Throttled as e:
@@ -319,7 +319,9 @@ def collect_history(cfg, sats, now, deadline):
                 page = json.loads(body)
                 page = page if isinstance(page, list) else page.get("results", [])
                 if any(o.get("norad_cat_id") != n for o in page):
-                    raise RuntimeError(f"a API devolveu observacoes de outro satelite para {n}")
+                    note("warning", f"historico {n}: a API devolveu observacoes de outro satelite, nada foi gravado")
+                    s["end"] = True
+                    continue
                 jobs, ledger = [], []
                 for o in page:
                     us = frame_urls(o)
