@@ -113,3 +113,5 @@
 {"obs":15701990,"t":"2026-12-22T14:33:57Z","gs":5389,"mode":"GFSK","published":0,"read":0,"final":true,"station":"STH_CBR_TRACKER","el":16.194489158647688,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/22/14/15701990/satnogs_15701990_2026-12-22T14-33-57.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15709296,"t":"2026-12-22T14:17:32Z","gs":4394,"mode":"GFSK","published":1,"read":1,"final":true,"station":"JF6FYI Nishikazu_KitaKyushu_QFH (UHF)","el":67.41859656452895,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/22/14/15709296/satnogs_15709296_2026-12-22T14-17-32.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15730782,"t":"2026-12-24T21:53:12Z","gs":342,"mode":"GFSK","published":2,"read":2,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15730782,"t":"2026-12-24T21:53:12Z","gs":342,"mode":"GFSK","published":6,"read":6,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15719461,"t":"2026-12-24T18:20:26Z","gs":5137,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-25T02:38:00Z"}

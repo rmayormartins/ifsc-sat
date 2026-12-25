@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T22:00:25Z",
+ "updated": "2026-12-25T02:38:00Z",
  "satellites": [
   {
    "norad": 60237,
    "name": "GRBBeta",
    "frames": 300,
    "obs": 60,
-   "last": "2026-12-24T21:57:08Z",
-   "updated": "2026-12-24T22:00:25Z"
+   "last": "2026-12-24T21:58:35Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 59112,
@@ -21,9 +21,9 @@
    "norad": 39444,
    "name": "FUNcube-1 (AO-73)",
    "frames": 0,
-   "obs": 50,
+   "obs": 51,
    "last": null,
-   "updated": "2026-12-24T22:00:25Z"
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 25544,
@@ -44,50 +44,50 @@
   {
    "norad": 57172,
    "name": "UmKA-1",
-   "frames": 6,
-   "obs": 50,
-   "last": "2026-12-24T21:27:20Z",
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 23,
+   "obs": 59,
+   "last": "2026-12-25T02:01:56Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 57175,
    "name": "CUBEBEL-2",
-   "frames": 0,
-   "obs": 50,
-   "last": null,
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 12,
+   "obs": 56,
+   "last": "2026-12-25T02:14:37Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 62391,
    "name": "LASARsat",
-   "frames": 0,
-   "obs": 50,
-   "last": null,
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 24,
+   "obs": 54,
+   "last": "2026-12-25T02:07:01Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 62394,
    "name": "CroCube",
-   "frames": 0,
-   "obs": 50,
-   "last": null,
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 13,
+   "obs": 54,
+   "last": "2026-12-25T01:27:05Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 64880,
    "name": "Geoscan-1",
-   "frames": 0,
-   "obs": 18,
-   "last": null,
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 9,
+   "obs": 19,
+   "last": "2026-12-25T01:15:01Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 64890,
    "name": "Geoscan-2",
-   "frames": 0,
-   "obs": 14,
-   "last": null,
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 13,
+   "obs": 15,
+   "last": "2026-12-25T01:55:17Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 66778,
@@ -101,17 +101,17 @@
    "norad": 67291,
    "name": "QMR-KWT 2",
    "frames": 9,
-   "obs": 50,
+   "obs": 51,
    "last": "2026-12-24T21:55:46Z",
-   "updated": "2026-12-24T22:00:25Z"
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 69015,
    "name": "FrontierSat",
    "frames": 300,
-   "obs": 25,
-   "last": "2026-12-24T21:21:00Z",
-   "updated": "2026-12-24T22:00:25Z"
+   "obs": 50,
+   "last": "2026-12-25T02:22:30Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 101101,
@@ -125,49 +125,49 @@
    "norad": 61746,
    "name": "Colibri-S",
    "frames": 300,
-   "obs": 25,
-   "last": "2026-12-24T21:31:35Z",
-   "updated": "2026-12-24T22:00:25Z"
+   "obs": 26,
+   "last": "2026-12-24T22:19:41Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 40931,
    "name": "LAPAN-A2",
    "frames": 10,
-   "obs": 21,
+   "obs": 24,
    "last": "2026-12-24T21:50:32Z",
-   "updated": "2026-12-24T22:00:25Z"
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 63217,
    "name": "TEVEL2-1",
-   "frames": 45,
-   "obs": 50,
-   "last": "2026-12-24T21:34:26Z",
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 71,
+   "obs": 52,
+   "last": "2026-12-24T23:05:51Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 63235,
    "name": "OTP-2",
    "frames": 0,
-   "obs": 0,
+   "obs": 1,
    "last": null,
-   "updated": "2026-12-24T21:00:38Z"
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 63251,
    "name": "UVSQ-SAT-NG",
-   "frames": 0,
-   "obs": 26,
-   "last": null,
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 1,
+   "obs": 27,
+   "last": "2026-12-24T22:35:41Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 68446,
    "name": "HADES-SA",
    "frames": 0,
-   "obs": 25,
+   "obs": 50,
    "last": null,
-   "updated": "2026-12-24T22:00:25Z"
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 46494,
@@ -189,17 +189,17 @@
    "norad": 27607,
    "name": "SaudiSat-1C (SO-50)",
    "frames": 0,
-   "obs": 52,
+   "obs": 57,
    "last": null,
-   "updated": "2026-12-24T21:50:35Z"
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 35933,
    "name": "BEESAT",
-   "frames": 263,
-   "obs": 50,
-   "last": "2026-12-24T12:54:36Z",
-   "updated": "2026-12-24T21:00:38Z"
+   "frames": 271,
+   "obs": 54,
+   "last": "2026-12-25T00:49:20Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 39446,
@@ -220,26 +220,26 @@
   {
    "norad": 40012,
    "name": "UNISAT-6",
-   "frames": 68,
-   "obs": 50,
-   "last": "2026-12-24T17:12:49Z",
-   "updated": "2026-12-24T21:00:38Z"
+   "frames": 72,
+   "obs": 53,
+   "last": "2026-12-25T02:29:49Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 40014,
    "name": "BUGSAT-1",
-   "frames": 57,
-   "obs": 37,
-   "last": "2026-12-24T02:46:35Z",
-   "updated": "2026-12-24T21:50:35Z"
+   "frames": 58,
+   "obs": 38,
+   "last": "2026-12-24T22:38:22Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 27848,
    "name": "CUBESAT XI-IV",
-   "frames": 119,
-   "obs": 51,
-   "last": "2026-12-24T16:59:37Z",
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 122,
+   "obs": 52,
+   "last": "2026-12-24T22:01:19Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 28895,
@@ -252,18 +252,18 @@
   {
    "norad": 32785,
    "name": "CUTE-1.7+APD II",
-   "frames": 95,
-   "obs": 50,
-   "last": "2026-12-24T16:22:13Z",
-   "updated": "2026-12-24T21:00:38Z"
+   "frames": 96,
+   "obs": 51,
+   "last": "2026-12-25T00:14:22Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 41789,
    "name": "ALSAT 1N",
    "frames": 300,
-   "obs": 50,
-   "last": "2026-12-24T19:42:18Z",
-   "updated": "2026-12-24T21:00:38Z"
+   "obs": 52,
+   "last": "2026-12-24T23:46:48Z",
+   "updated": "2026-12-25T02:38:00Z"
   },
   {
    "norad": 43017,

@@ -98,3 +98,7 @@
 {"obs":15623493,"t":"2026-12-09T23:21:09Z","gs":431,"mode":"GMSK","published":0,"read":0,"final":true,"station":"PE0SAT-11","el":41.30047470309389,"baud":4800.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/9/23/15623493/satnogs_15623493_2026-12-09T23-21-09.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15611639,"t":"2026-12-09T23:19:37Z","gs":2029,"mode":"GMSK","published":1,"read":1,"final":true,"station":"EU1AEM","el":41.18265834059044,"baud":4800.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/9/23/15611639/satnogs_15611639_2026-12-09T23-19-37.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15611519,"t":"2026-12-09T21:41:22Z","gs":1710,"mode":"GMSK","published":5,"read":5,"final":true,"station":"EU1AEM","el":33.15485279784949,"baud":4800.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/9/21/15611519/satnogs_15611519_2026-12-09T21-41-22.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
+{"obs":15734044,"t":"2026-12-25T00:48:24Z","gs":5364,"mode":"GMSK","published":4,"read":4,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15735747,"t":"2026-12-25T00:42:23Z","gs":431,"mode":"GMSK","published":2,"read":2,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15734757,"t":"2026-12-24T23:02:17Z","gs":2968,"mode":"GMSK","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15720233,"t":"2026-12-24T23:00:55Z","gs":1710,"mode":"GMSK","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}

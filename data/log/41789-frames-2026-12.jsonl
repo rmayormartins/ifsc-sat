@@ -751,3 +751,40 @@
 {"t":"2026-12-20T04:14:50Z","hex":"414c314e0099000b030a21f0125405c000009119","obs":15693454,"gs":4349,"station":"Sofia SAT Club - Hadji Boby UHF","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-20T04:14:49Z","hex":"414c314e00980017030a050112091e0e01005120860601009ec0765700090000","obs":15693454,"gs":4349,"station":"Sofia SAT Club - Hadji Boby UHF","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-20T04:14:49Z","hex":"414c314e0097000a030a2ef012860698032003","obs":15693454,"gs":4349,"station":"Sofia SAT Club - Hadji Boby UHF","src":"net","got":"2026-12-24T21:50:35Z"}
+{"t":"2026-12-24T23:45:16Z","hex":"414c314e00e0000a030a2ef0128f0698032803","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T23:46:47Z","hex":"414c314e00ec000a030a2ef0129d1097032803","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T23:46:47Z","hex":"414c314e00ef000a030a2ef0128c1097032803","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T23:46:47Z","hex":"414c314e00ee000b030a21f0125405600000dc34","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T23:46:46Z","hex":"414c314e00eb000b030a21f01254eda00000d934","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T23:46:47Z","hex":"414c314e00f00017030a05011209ef1e02004820740601006fd1775700090000","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T23:46:46Z","hex":"414c314e00e9000a030a2ef0128f0698032803","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T23:46:47Z","hex":"414c314e00ed0017030a05011209ef1e02004820740601006fd1775700090000","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T23:46:48Z","hex":"414c314e00f1000b030a21f01254e6600000df34","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T23:46:46Z","hex":"414c314e00ea0017030a05011209ee1e02004820740601006ed1775700090000","obs":15734732,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:09:17Z","hex":"414c314e00a7000b030a21f01253efc000009632","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:09:17Z","hex":"414c314e00a60017030a050112091508020051209e10010095ba775700090000","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:09:17Z","hex":"414c314e00a5000a030a2ef0127a1097032803","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:09:17Z","hex":"414c314e00a4000b030a21f01254f30000009332","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:09:17Z","hex":"414c314e00a30017030a050112091408020051208f06010094ba775700090000","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:09:16Z","hex":"414c314e00a2000a030a2ef012b81097032803","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:09:16Z","hex":"414c314e00a1000b030a21f01253e0a000009032","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:09:16Z","hex":"414c314e00a00017030a050112091408020051208f06010094ba775700090000","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:09:16Z","hex":"414c314e009f000a030a2ef0128f0698032803","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:07:47Z","hex":"414c314e009e000b030a21f012540ea000008d32","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:07:47Z","hex":"414c314e009d0017030a05011209bb0702005120740601003bba775700090000","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:07:47Z","hex":"414c314e009c000a030a2ef0124f1093032803","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:07:47Z","hex":"414c314e009b000b030a21f01254002000008a32","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:07:47Z","hex":"414c314e009a0017030a05011209ba0702005120740601003aba775700090000","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:07:47Z","hex":"414c314e0099000a030a2ef0124f1095032803","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:07:46Z","hex":"414c314e0098000b030a21f01254068000008732","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:07:46Z","hex":"414c314e00970017030a05011209ba0702005120740601003aba775700090000","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:07:46Z","hex":"414c314e0096000a030a2ef012860698032803","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:10:48Z","hex":"414c314e00b0000b030a21f012540ea000009f32","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:10:48Z","hex":"414c314e00af0017030a0501120970080200f71f9e060100f0ba775700090000","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:10:48Z","hex":"414c314e00ae000a030a2ef0126f1082032803","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:10:48Z","hex":"414c314e00ad000b030a21f012540a2000009c32","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:10:47Z","hex":"414c314e00ac0017030a050112096f080200f71f9e060100efba775700090000","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:10:47Z","hex":"414c314e00ab000a030a2ef012921084032803","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:10:47Z","hex":"414c314e00aa000b030a21f01254e4c000009932","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:10:47Z","hex":"414c314e00a90017030a050112096f080200f71f9e060100efba775700090000","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-24T22:10:47Z","hex":"414c314e00a8000a030a2ef0127c068e032803","obs":15732604,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-25T02:38:00Z"}

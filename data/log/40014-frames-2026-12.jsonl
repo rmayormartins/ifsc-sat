@@ -165,3 +165,4 @@
 {"t":"2026-12-02T06:01:06Z","hex":"d872f7f5442b6421f39a3a4ddc364506ee26f586e1f20870217d5cd8e98e85b8dab2","obs":15571039,"gs":5354,"station":"Nashville GA Discone","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-01T22:09:58Z","hex":"a080","obs":15569483,"gs":4349,"station":"Sofia SAT Club - Hadji Boby UHF","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-01T00:00:20Z","hex":"d080f54bf534559c12","obs":15563272,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-24T21:50:35Z"}
+{"t":"2026-12-24T22:38:22Z","hex":"800bc44dadbbd66b9eb551e558","obs":15734438,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-25T02:38:00Z"}

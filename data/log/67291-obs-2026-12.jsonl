@@ -100,3 +100,4 @@
 {"obs":15614333,"t":"2026-12-08T18:17:50Z","gs":2549,"mode":"GMSK","published":6,"read":6,"final":true,"station":"Um Alaish 4b","el":17.87107344146439,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/8/18/15614333/satnogs_15614333_2026-12-08T18-17-50.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15734222,"t":"2026-12-24T21:53:46Z","gs":1466,"mode":"GMSK","published":4,"read":4,"final":false,"got":"2026-12-24T22:00:25Z"}
 {"obs":15734209,"t":"2026-12-24T21:53:13Z","gs":1696,"mode":"GMSK","published":5,"read":5,"final":false,"got":"2026-12-24T22:00:25Z"}
+{"obs":15719458,"t":"2026-12-24T15:58:10Z","gs":5137,"mode":"GMSK","published":0,"read":0,"final":true,"got":"2026-12-25T02:38:00Z"}

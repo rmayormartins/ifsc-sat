@@ -98,3 +98,9 @@
 {"obs":15700296,"t":"2026-12-22T20:30:39Z","gs":2029,"mode":"FSK","published":3,"read":3,"final":true,"station":"EU1AEM","el":19.739753163100865,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/22/20/15700296/satnogs_15700296_2026-12-22T20-30-39.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15700322,"t":"2026-12-22T20:29:19Z","gs":3282,"mode":"FSK","published":5,"read":5,"final":true,"station":"ha7dcd and decent.org","el":46.417587669549036,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/22/20/15700322/satnogs_15700322_2026-12-22T20-29-19.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15700339,"t":"2026-12-22T20:29:17Z","gs":2410,"mode":"FSK","published":13,"read":13,"final":true,"station":"GAO UHF","el":67.03636216037587,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/22/20/15700339/satnogs_15700339_2026-12-22T20-29-17.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
+{"obs":15731204,"t":"2026-12-25T02:14:01Z","gs":4394,"mode":"FSK","published":2,"read":2,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15721499,"t":"2026-12-25T01:44:32Z","gs":1461,"mode":"FSK","published":7,"read":7,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15721497,"t":"2026-12-25T00:36:04Z","gs":2107,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15721509,"t":"2026-12-24T23:21:04Z","gs":1936,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15732907,"t":"2026-12-24T22:37:02Z","gs":5364,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15733228,"t":"2026-12-24T21:04:51Z","gs":4356,"mode":"FSK","published":0,"read":0,"final":false,"got":"2026-12-25T02:38:00Z"}
