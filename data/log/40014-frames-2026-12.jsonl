@@ -166,3 +166,8 @@
 {"t":"2026-12-01T22:09:58Z","hex":"a080","obs":15569483,"gs":4349,"station":"Sofia SAT Club - Hadji Boby UHF","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-01T00:00:20Z","hex":"d080f54bf534559c12","obs":15563272,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-24T22:38:22Z","hex":"800bc44dadbbd66b9eb551e558","obs":15734438,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-25T02:38:00Z"}
+{"t":"2026-12-25T13:12:11Z","hex":"c065afe037","obs":15739271,"gs":431,"station":"PE0SAT-11","src":"net","got":"2026-12-25T16:53:20Z"}
+{"t":"2026-12-25T11:36:06Z","hex":"00dabcb1c180cc6a61","obs":15739222,"gs":4460,"station":"Sofia SAT Club - Bay Ivan","src":"net","got":"2026-12-25T16:53:20Z"}
+{"t":"2026-12-25T11:35:07Z","hex":"c0ee15134e065ce25cd93bd65645796749f562fbe34cbe536b4776650412","obs":15739222,"gs":4460,"station":"Sofia SAT Club - Bay Ivan","src":"net","got":"2026-12-25T16:53:20Z"}
+{"t":"2026-12-25T11:34:21Z","hex":"00","obs":15739222,"gs":4460,"station":"Sofia SAT Club - Bay Ivan","src":"net","got":"2026-12-25T16:53:20Z"}
+{"t":"2026-12-25T11:37:57Z","hex":"e0f6485000d6b8928ab2754cb5","obs":15730978,"gs":2968,"station":"UX5UL","src":"net","got":"2026-12-25T16:53:20Z"}

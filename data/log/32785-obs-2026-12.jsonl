@@ -102,3 +102,6 @@
 {"obs":15606984,"t":"2026-12-07T15:48:14Z","gs":431,"mode":"CW","published":4,"read":4,"final":true,"station":"PE0SAT-11","el":73.02963871735783,"baud":19.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/7/15/15606984/satnogs_15606984_2026-12-07T15-48-14.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15735812,"t":"2026-12-25T00:07:58Z","gs":754,"mode":"CW","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}
 {"obs":15735812,"t":"2026-12-25T00:07:58Z","gs":754,"mode":"CW","published":1,"read":1,"final":true,"got":"2026-12-25T09:33:25Z"}
+{"obs":15739562,"t":"2026-12-25T13:17:53Z","gs":754,"mode":"CW","published":2,"read":2,"final":false,"got":"2026-12-25T16:53:20Z"}
+{"obs":15724866,"t":"2026-12-25T07:47:13Z","gs":2535,"mode":"CW","published":6,"read":6,"final":true,"got":"2026-12-25T16:53:20Z"}
+{"obs":15733283,"t":"2026-12-25T05:20:46Z","gs":4356,"mode":"CW","published":0,"read":0,"final":true,"got":"2026-12-25T16:53:20Z"}

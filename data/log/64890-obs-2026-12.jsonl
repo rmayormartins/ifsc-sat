@@ -31,3 +31,4 @@
 {"obs":15553278,"t":"2026-12-01T01:55:14Z","gs":1710,"mode":"GFSK","published":15,"read":15,"final":true,"station":"EU1AEM","el":35.528152295888766,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/1/1/15553278/satnogs_15553278_2026-12-01T01-55-14.ogg","wf":true,"img":0,"got":"2026-12-24T21:35:43Z"}
 {"obs":15720142,"t":"2026-12-25T01:50:55Z","gs":1710,"mode":"GFSK","published":13,"read":13,"final":false,"got":"2026-12-25T02:38:00Z"}
 {"obs":15720142,"t":"2026-12-25T01:50:55Z","gs":1710,"mode":"GFSK","published":13,"read":13,"final":true,"got":"2026-12-25T09:33:25Z"}
+{"obs":15725511,"t":"2026-12-25T12:29:46Z","gs":1710,"mode":"GFSK","published":4,"read":4,"final":false,"got":"2026-12-25T16:53:20Z"}

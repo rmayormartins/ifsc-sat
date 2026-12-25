@@ -70,3 +70,6 @@
 {"obs":15569483,"t":"2026-12-01T22:03:44Z","gs":4349,"mode":"FSK","published":1,"read":1,"final":true,"station":"Sofia SAT Club - Hadji Boby UHF","el":57.19344523737803,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/1/22/15569483/satnogs_15569483_2026-12-01T22-03-44.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15734438,"t":"2026-12-24T22:34:08Z","gs":2173,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}
 {"obs":15734438,"t":"2026-12-24T22:34:08Z","gs":2173,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-25T09:33:25Z"}
+{"obs":15739271,"t":"2026-12-25T13:06:49Z","gs":431,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-25T16:53:20Z"}
+{"obs":15739222,"t":"2026-12-25T11:33:32Z","gs":4460,"mode":"FSK","published":3,"read":3,"final":false,"got":"2026-12-25T16:53:20Z"}
+{"obs":15730978,"t":"2026-12-25T11:30:30Z","gs":2968,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-25T16:53:20Z"}
