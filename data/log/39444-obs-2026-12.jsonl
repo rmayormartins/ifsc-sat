@@ -99,3 +99,6 @@
 {"obs":15656357,"t":"2026-12-15T05:10:23Z","gs":5388,"mode":"BPSK","published":6,"read":6,"final":true,"station":"Hamiltron","el":39.04932884478035,"baud":1200.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/15/5/15656357/satnogs_15656357_2026-12-15T05-10-23.wav","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15656462,"t":"2026-12-15T02:49:58Z","gs":4094,"mode":"BPSK","published":2,"read":2,"final":true,"station":"Sofia SAT Club - LZ1GNU","el":68.59631576136867,"baud":1200.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/15/2/15656462/satnogs_15656462_2026-12-15T02-49-58.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15731383,"t":"2026-12-24T18:48:04Z","gs":2107,"mode":"BPSK","published":0,"read":0,"final":true,"got":"2026-12-25T02:38:00Z"}
+{"obs":15736308,"t":"2026-12-25T06:56:24Z","gs":2107,"mode":"BPSK","published":5,"read":5,"final":false,"got":"2026-12-25T09:33:25Z"}
+{"obs":15727874,"t":"2026-12-25T06:54:37Z","gs":4434,"mode":"BPSK","published":1,"read":1,"final":false,"got":"2026-12-25T09:33:25Z"}
+{"obs":15720469,"t":"2026-12-25T02:35:11Z","gs":2202,"mode":"BPSK","published":29,"read":29,"final":true,"got":"2026-12-25T09:33:25Z"}

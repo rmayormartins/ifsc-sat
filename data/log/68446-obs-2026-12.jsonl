@@ -100,3 +100,4 @@
 {"obs":15620876,"t":"2026-12-09T14:00:33Z","gs":1466,"mode":"GENESIS FSK","published":0,"read":0,"final":true,"station":"PE0SAT-12","el":63.691726846762094,"baud":800.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/9/14/15620876/satnogs_15620876_2026-12-09T14-00-33.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15734691,"t":"2026-12-24T22:19:12Z","gs":754,"mode":"GENESIS FSK","published":0,"read":0,"final":false,"got":"2026-12-25T02:38:00Z"}
 {"obs":15719464,"t":"2026-12-24T19:13:20Z","gs":5137,"mode":"GENESIS FSK","published":0,"read":0,"final":true,"got":"2026-12-25T02:38:00Z"}
+{"obs":15734691,"t":"2026-12-24T22:19:12Z","gs":754,"mode":"GENESIS FSK","published":0,"read":0,"final":true,"got":"2026-12-25T09:33:25Z"}

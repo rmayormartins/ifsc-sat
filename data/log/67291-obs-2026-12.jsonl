@@ -101,3 +101,6 @@
 {"obs":15734222,"t":"2026-12-24T21:53:46Z","gs":1466,"mode":"GMSK","published":4,"read":4,"final":false,"got":"2026-12-24T22:00:25Z"}
 {"obs":15734209,"t":"2026-12-24T21:53:13Z","gs":1696,"mode":"GMSK","published":5,"read":5,"final":false,"got":"2026-12-24T22:00:25Z"}
 {"obs":15719458,"t":"2026-12-24T15:58:10Z","gs":5137,"mode":"GMSK","published":0,"read":0,"final":true,"got":"2026-12-25T02:38:00Z"}
+{"obs":15734509,"t":"2026-12-25T03:12:21Z","gs":4451,"mode":"SSTV","published":2,"read":2,"final":true,"got":"2026-12-25T09:33:25Z"}
+{"obs":15734222,"t":"2026-12-24T21:53:46Z","gs":1466,"mode":"GMSK","published":4,"read":4,"final":true,"got":"2026-12-25T09:33:25Z"}
+{"obs":15734209,"t":"2026-12-24T21:53:13Z","gs":1696,"mode":"GMSK","published":5,"read":5,"final":true,"got":"2026-12-25T09:33:25Z"}

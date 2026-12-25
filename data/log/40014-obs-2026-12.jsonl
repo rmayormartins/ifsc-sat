@@ -69,3 +69,4 @@
 {"obs":15566676,"t":"2026-12-01T23:40:48Z","gs":3855,"mode":"FSK","published":0,"read":0,"final":true,"station":"GS ChNord VHF/UHF","el":80.56407349788701,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/1/23/15566676/satnogs_15566676_2026-12-01T23-40-48.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15569483,"t":"2026-12-01T22:03:44Z","gs":4349,"mode":"FSK","published":1,"read":1,"final":true,"station":"Sofia SAT Club - Hadji Boby UHF","el":57.19344523737803,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/1/22/15569483/satnogs_15569483_2026-12-01T22-03-44.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15734438,"t":"2026-12-24T22:34:08Z","gs":2173,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15734438,"t":"2026-12-24T22:34:08Z","gs":2173,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-25T09:33:25Z"}

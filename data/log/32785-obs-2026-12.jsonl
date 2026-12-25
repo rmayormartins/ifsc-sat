@@ -101,3 +101,4 @@
 {"obs":15606996,"t":"2026-12-07T15:48:44Z","gs":1696,"mode":"CW","published":1,"read":1,"final":true,"station":"PE0SAT-31","el":73.03654345395675,"baud":19.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/7/15/15606996/satnogs_15606996_2026-12-07T15-48-44.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15606984,"t":"2026-12-07T15:48:14Z","gs":431,"mode":"CW","published":4,"read":4,"final":true,"station":"PE0SAT-11","el":73.02963871735783,"baud":19.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/7/15/15606984/satnogs_15606984_2026-12-07T15-48-14.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15735812,"t":"2026-12-25T00:07:58Z","gs":754,"mode":"CW","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15735812,"t":"2026-12-25T00:07:58Z","gs":754,"mode":"CW","published":1,"read":1,"final":true,"got":"2026-12-25T09:33:25Z"}

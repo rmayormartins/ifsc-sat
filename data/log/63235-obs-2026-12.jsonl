@@ -1,2 +1,3 @@
 {"obs":15572306,"t":"2026-12-03T00:16:14Z","gs":91,"mode":"GFSK","published":0,"read":0,"final":true,"station":"M0EYT","el":15.791572523698724,"baud":4800.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/3/0/15572306/satnogs_15572306_2026-12-03T00-16-14.ogg","wf":true,"img":0,"got":"2026-12-24T21:20:19Z"}
 {"obs":15736018,"t":"2026-12-25T00:15:49Z","gs":5389,"mode":"GFSK","published":0,"read":0,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15736018,"t":"2026-12-25T00:15:49Z","gs":5389,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-25T09:33:25Z"}

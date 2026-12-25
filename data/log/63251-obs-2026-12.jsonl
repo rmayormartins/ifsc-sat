@@ -57,3 +57,6 @@
 {"obs":15561802,"t":"2026-12-01T09:10:06Z","gs":4151,"mode":"BPSK","published":2,"read":2,"final":true,"station":"DEX-X","el":88.21446517997398,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/1/9/15561802/satnogs_15561802_2026-12-01T09-10-06.ogg","wf":true,"img":0,"got":"2026-12-24T21:35:43Z"}
 {"obs":15562886,"t":"2026-12-01T03:11:56Z","gs":3020,"mode":"BPSK","published":0,"read":0,"final":true,"station":"Jim UHF","el":30.246971884611547,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/1/3/15562886/satnogs_15562886_2026-12-01T03-11-56.ogg","wf":true,"img":0,"got":"2026-12-24T21:35:43Z"}
 {"obs":15734452,"t":"2026-12-24T22:34:57Z","gs":1466,"mode":"BPSK","published":1,"read":1,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15738083,"t":"2026-12-25T07:54:56Z","gs":1864,"mode":"BPSK","published":6,"read":6,"final":false,"got":"2026-12-25T09:33:25Z"}
+{"obs":15734784,"t":"2026-12-25T03:26:53Z","gs":3020,"mode":"BPSK","published":3,"read":3,"final":true,"got":"2026-12-25T09:33:25Z"}
+{"obs":15734452,"t":"2026-12-24T22:34:57Z","gs":1466,"mode":"BPSK","published":1,"read":1,"final":true,"got":"2026-12-25T09:33:25Z"}

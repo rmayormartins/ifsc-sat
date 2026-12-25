@@ -59,3 +59,7 @@
 {"t":"2026-12-02T00:30:21Z","hex":"803705788bd9186c404c273f1223de3c273c4bed81eb3d8d","obs":15561958,"gs":1710,"station":"EU1AEM","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-01T18:53:00Z","hex":"c07a6daaea26aa6d7d79747b0a","obs":15562417,"gs":5042,"station":"LU3ARN","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-01T18:53:00Z","hex":"409fb224af768aab29eecdf748cce8e4306a","obs":15562417,"gs":5042,"station":"LU3ARN","src":"net","got":"2026-12-24T21:50:35Z"}
+{"t":"2026-12-25T04:47:20Z","hex":"76ec553de1a89b89d85add45e537","obs":15735831,"gs":5364,"station":"EC4K","src":"net","got":"2026-12-25T09:33:25Z"}
+{"t":"2026-12-25T03:10:59Z","hex":"90376a3f42d70b39","obs":15734700,"gs":5361,"station":"EC4K","src":"net","got":"2026-12-25T09:33:25Z"}
+{"t":"2026-12-25T03:03:26Z","hex":"00","obs":15736649,"gs":1864,"station":"SA2KNG Omni UHF/VHF","src":"net","got":"2026-12-25T09:33:25Z"}
+{"t":"2026-12-25T03:02:46Z","hex":"b0","obs":15736649,"gs":1864,"station":"SA2KNG Omni UHF/VHF","src":"net","got":"2026-12-25T09:33:25Z"}
