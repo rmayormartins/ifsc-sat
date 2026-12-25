@@ -100,3 +100,6 @@
 {"obs":15647153,"t":"2026-12-14T22:28:56Z","gs":342,"mode":"FMN","published":0,"read":0,"final":true,"station":"EA5WA Pobla Llarga","el":25.403055093584523,"baud":null,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/14/22/15647153/satnogs_15647153_2026-12-14T22-28-56.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15731131,"t":"2026-12-25T00:41:20Z","gs":5049,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-25T09:33:25Z"}
 {"obs":15718289,"t":"2026-12-24T18:21:36Z","gs":5243,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-25T09:33:25Z"}
+{"obs":15724913,"t":"2026-12-25T14:07:43Z","gs":2535,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15730796,"t":"2026-12-25T10:08:57Z","gs":342,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15730784,"t":"2026-12-24T22:38:42Z","gs":342,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-25T21:58:01Z"}

@@ -100,3 +100,4 @@
 {"obs":15581032,"t":"2026-12-03T20:22:45Z","gs":3689,"mode":"BPSK","published":36,"read":36,"final":true,"station":"DF0OHM Turnstile VHF (Test UHF)","el":65.33503050025698,"baud":1200.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/3/20/15581032/satnogs_15581032_2026-12-03T20-22-45.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15738429,"t":"2026-12-25T09:06:09Z","gs":3045,"mode":"BPSK","published":0,"read":0,"final":false,"got":"2026-12-25T09:33:25Z"}
 {"obs":15738429,"t":"2026-12-25T09:06:09Z","gs":3045,"mode":"BPSK","published":0,"read":0,"final":true,"got":"2026-12-25T16:53:20Z"}
+{"obs":15740850,"t":"2026-12-25T18:30:00Z","gs":1438,"mode":"USB","published":0,"read":0,"final":false,"got":"2026-12-25T21:58:01Z"}

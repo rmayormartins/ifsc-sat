@@ -73,3 +73,6 @@
 {"obs":15739271,"t":"2026-12-25T13:06:49Z","gs":431,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-25T16:53:20Z"}
 {"obs":15739222,"t":"2026-12-25T11:33:32Z","gs":4460,"mode":"FSK","published":3,"read":3,"final":false,"got":"2026-12-25T16:53:20Z"}
 {"obs":15730978,"t":"2026-12-25T11:30:30Z","gs":2968,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-25T16:53:20Z"}
+{"obs":15739271,"t":"2026-12-25T13:06:49Z","gs":431,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15739222,"t":"2026-12-25T11:33:32Z","gs":4460,"mode":"FSK","published":3,"read":3,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15730978,"t":"2026-12-25T11:30:30Z","gs":2968,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-25T21:58:01Z"}

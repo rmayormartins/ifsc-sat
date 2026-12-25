@@ -130,3 +130,4 @@
 {"t":"2026-12-25T14:12:37Z","hex":"a8d011d43030b18d10e08546b44364","obs":15739639,"gs":2968,"station":"UX5UL","src":"net","got":"2026-12-25T16:53:20Z"}
 {"t":"2026-12-25T14:08:48Z","hex":"c08c65e92883627a","obs":15739639,"gs":2968,"station":"UX5UL","src":"net","got":"2026-12-25T16:53:20Z"}
 {"t":"2026-12-25T14:05:17Z","hex":"a436b8b3fc83a66698b154adc901865103dcb4c5c1d28ce975d57efcdda220","obs":15725634,"gs":1710,"station":"EU1AEM","src":"net","got":"2026-12-25T16:53:20Z"}
+{"t":"2026-12-25T18:29:55Z","hex":"32e1111068d6ce1a3b","obs":15737557,"gs":4394,"station":"JF6FYI Nishikazu_KitaKyushu_QFH (UHF)","src":"net","got":"2026-12-25T21:58:01Z"}

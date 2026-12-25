@@ -115,3 +115,23 @@
 {"obs":15693454,"t":"2026-12-20T04:08:33Z","gs":4349,"mode":"FSK","published":26,"read":26,"final":true,"station":"Sofia SAT Club - Hadji Boby UHF","el":84.76801554181971,"baud":9600.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/20/4/15693454/satnogs_15693454_2026-12-20T04-08-33.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15734732,"t":"2026-12-24T23:39:38Z","gs":5259,"mode":"FSK","published":10,"read":10,"final":false,"got":"2026-12-25T02:38:00Z"}
 {"obs":15732604,"t":"2026-12-24T22:04:20Z","gs":5130,"mode":"FSK","published":27,"read":27,"final":false,"got":"2026-12-25T02:38:00Z"}
+{"obs":15734683,"t":"2026-12-25T21:41:32Z","gs":4451,"mode":"FSK","published":9,"read":9,"final":false,"got":"2026-12-25T21:58:01Z"}
+{"obs":15739556,"t":"2026-12-25T17:45:07Z","gs":5364,"mode":"FSK","published":5,"read":5,"final":false,"got":"2026-12-25T21:58:01Z"}
+{"obs":15738821,"t":"2026-12-25T16:10:04Z","gs":4604,"mode":"FSK","published":6,"read":6,"final":false,"got":"2026-12-25T21:58:01Z"}
+{"obs":15739827,"t":"2026-12-25T14:35:51Z","gs":1864,"mode":"FSK","published":9,"read":9,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15725574,"t":"2026-12-25T14:29:56Z","gs":1710,"mode":"FSK","published":2,"read":2,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15739723,"t":"2026-12-25T14:27:52Z","gs":2968,"mode":"FSK","published":31,"read":31,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15738448,"t":"2026-12-25T13:18:46Z","gs":5263,"mode":"FSK","published":2,"read":2,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15736566,"t":"2026-12-25T13:13:48Z","gs":5376,"mode":"FSK","published":22,"read":22,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15738020,"t":"2026-12-25T08:44:06Z","gs":2178,"mode":"FSK","published":3,"read":3,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15730257,"t":"2026-12-25T08:43:08Z","gs":5042,"mode":"FSK","published":3,"read":3,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15724865,"t":"2026-12-25T07:34:41Z","gs":2535,"mode":"FSK","published":0,"read":0,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15737325,"t":"2026-12-25T06:40:06Z","gs":431,"mode":"FSK","published":2,"read":2,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15733281,"t":"2026-12-25T05:05:03Z","gs":4356,"mode":"FSK","published":0,"read":0,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15736824,"t":"2026-12-25T05:02:40Z","gs":431,"mode":"FSK","published":3,"read":3,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15736830,"t":"2026-12-25T05:02:40Z","gs":2173,"mode":"FSK","published":6,"read":6,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15720873,"t":"2026-12-25T05:02:35Z","gs":5238,"mode":"FSK","published":6,"read":6,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15737079,"t":"2026-12-25T05:01:05Z","gs":1864,"mode":"FSK","published":10,"read":10,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15720194,"t":"2026-12-25T03:23:23Z","gs":1710,"mode":"FSK","published":20,"read":20,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15734732,"t":"2026-12-24T23:39:38Z","gs":5259,"mode":"FSK","published":10,"read":10,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15732604,"t":"2026-12-24T22:04:20Z","gs":5130,"mode":"FSK","published":27,"read":27,"final":true,"got":"2026-12-25T21:58:01Z"}
