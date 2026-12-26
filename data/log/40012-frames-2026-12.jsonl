@@ -134,3 +134,4 @@
 {"t":"2026-12-26T04:15:40Z","hex":"66bd89b878534bf296ad3010b47e","obs":15742582,"gs":5364,"station":"EC4K","src":"net","got":"2026-12-26T09:07:55Z"}
 {"t":"2026-12-26T02:42:44Z","hex":"00baed94e29d8495e382735d7b365cddb1ae159f50","obs":15743350,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-26T09:07:55Z"}
 {"t":"2026-12-26T02:40:00Z","hex":"70e69422ca00ac","obs":15741838,"gs":5362,"station":"EC4K","src":"net","got":"2026-12-26T09:07:55Z"}
+{"t":"2026-12-26T14:24:09Z","hex":"3e3019d6c029270a66e0dac4e36ee60c1f0efe45a53dbb18cfa3b57ab53d58bc359bde8273791d84a202c86ec05af599da990c4fe1e6d3b9cea940cf0b18603cadfbdacbbd3faf0f","obs":15747538,"gs":4460,"station":"Sofia SAT Club - Bay Ivan","src":"net","got":"2026-12-26T15:44:02Z"}

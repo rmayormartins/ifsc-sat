@@ -105,3 +105,5 @@
 {"obs":15744164,"t":"2026-12-26T08:50:20Z","gs":5364,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-26T09:07:55Z"}
 {"obs":15738072,"t":"2026-12-26T03:07:01Z","gs":5389,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-26T09:07:55Z"}
 {"obs":15731122,"t":"2026-12-25T23:32:34Z","gs":4434,"mode":"SSTV","published":1,"read":1,"final":true,"got":"2026-12-26T09:07:55Z"}
+{"obs":15738073,"t":"2026-12-26T09:38:14Z","gs":5389,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-26T15:44:02Z"}
+{"obs":15744164,"t":"2026-12-26T08:50:20Z","gs":5364,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-26T15:44:02Z"}
