@@ -131,3 +131,6 @@
 {"t":"2026-12-25T14:08:48Z","hex":"c08c65e92883627a","obs":15739639,"gs":2968,"station":"UX5UL","src":"net","got":"2026-12-25T16:53:20Z"}
 {"t":"2026-12-25T14:05:17Z","hex":"a436b8b3fc83a66698b154adc901865103dcb4c5c1d28ce975d57efcdda220","obs":15725634,"gs":1710,"station":"EU1AEM","src":"net","got":"2026-12-25T16:53:20Z"}
 {"t":"2026-12-25T18:29:55Z","hex":"32e1111068d6ce1a3b","obs":15737557,"gs":4394,"station":"JF6FYI Nishikazu_KitaKyushu_QFH (UHF)","src":"net","got":"2026-12-25T21:58:01Z"}
+{"t":"2026-12-26T04:15:40Z","hex":"66bd89b878534bf296ad3010b47e","obs":15742582,"gs":5364,"station":"EC4K","src":"net","got":"2026-12-26T09:07:55Z"}
+{"t":"2026-12-26T02:42:44Z","hex":"00baed94e29d8495e382735d7b365cddb1ae159f50","obs":15743350,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-26T09:07:55Z"}
+{"t":"2026-12-26T02:40:00Z","hex":"70e69422ca00ac","obs":15741838,"gs":5362,"station":"EC4K","src":"net","got":"2026-12-26T09:07:55Z"}

@@ -141,3 +141,16 @@
 {"obs":15738821,"t":"2026-12-25T16:10:04Z","gs":4604,"mode":"FSK","published":6,"read":6,"final":true,"got":"2026-12-26T02:22:53Z"}
 {"obs":15740053,"t":"2026-12-25T16:08:04Z","gs":2173,"mode":"FSK","published":0,"read":0,"final":true,"got":"2026-12-26T02:22:53Z"}
 {"obs":15737330,"t":"2026-12-25T06:40:06Z","gs":2173,"mode":"FSK","published":0,"read":0,"final":true,"got":"2026-12-26T02:22:53Z"}
+{"obs":15744690,"t":"2026-12-26T08:04:20Z","gs":2535,"mode":"FSK","published":18,"read":18,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15744265,"t":"2026-12-26T05:36:30Z","gs":1466,"mode":"FSK","published":9,"read":9,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15743087,"t":"2026-12-26T05:35:20Z","gs":4604,"mode":"FSK","published":9,"read":9,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15738725,"t":"2026-12-26T05:33:11Z","gs":3106,"mode":"FSK","published":2,"read":2,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15744258,"t":"2026-12-26T05:32:53Z","gs":2173,"mode":"FSK","published":8,"read":8,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15744251,"t":"2026-12-26T05:32:53Z","gs":431,"mode":"FSK","published":16,"read":16,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15744585,"t":"2026-12-26T05:31:27Z","gs":1864,"mode":"FSK","published":18,"read":18,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15729604,"t":"2026-12-26T05:31:11Z","gs":2029,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15738933,"t":"2026-12-26T04:00:57Z","gs":6,"mode":"FSK","published":9,"read":9,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15729498,"t":"2026-12-26T03:53:35Z","gs":1710,"mode":"FSK","published":7,"read":7,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15743377,"t":"2026-12-26T02:17:26Z","gs":2968,"mode":"FSK","published":11,"read":11,"final":true,"got":"2026-12-26T09:07:55Z"}
+{"obs":15732605,"t":"2026-12-25T22:34:54Z","gs":5130,"mode":"FSK","published":8,"read":8,"final":true,"got":"2026-12-26T09:07:55Z"}
+{"obs":15734683,"t":"2026-12-25T21:41:32Z","gs":4451,"mode":"FSK","published":9,"read":9,"final":true,"got":"2026-12-26T09:07:55Z"}

@@ -38,3 +38,5 @@
 {"obs":15720247,"t":"2026-12-25T01:11:55Z","gs":1710,"mode":"GFSK","published":9,"read":9,"final":true,"got":"2026-12-25T09:33:25Z"}
 {"obs":15734566,"t":"2026-12-25T08:24:19Z","gs":4451,"mode":"GFSK","published":4,"read":4,"final":true,"got":"2026-12-25T16:53:20Z"}
 {"obs":15729458,"t":"2026-12-26T02:11:29Z","gs":1710,"mode":"GFSK","published":11,"read":11,"final":false,"got":"2026-12-26T02:22:53Z"}
+{"obs":15729599,"t":"2026-12-26T03:44:29Z","gs":2029,"mode":"GFSK","published":15,"read":15,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15729458,"t":"2026-12-26T02:11:29Z","gs":1710,"mode":"GFSK","published":11,"read":11,"final":true,"got":"2026-12-26T09:07:55Z"}

@@ -67,3 +67,4 @@
 {"t":"2026-12-25T12:22:42Z","hex":"d0","obs":15725627,"gs":1710,"station":"EU1AEM","src":"net","got":"2026-12-25T16:53:20Z"}
 {"t":"2026-12-26T01:34:14Z","hex":"c9f2cbb79b83","obs":15729548,"gs":1710,"station":"EU1AEM","src":"net","got":"2026-12-26T02:22:53Z"}
 {"t":"2026-12-26T01:30:05Z","hex":"b29e","obs":15729548,"gs":1710,"station":"EU1AEM","src":"net","got":"2026-12-26T02:22:53Z"}
+{"t":"2026-12-26T03:04:37Z","hex":"c8dd63c62c6869b705b881df51bd2bc67ca567c3fc","obs":15743824,"gs":1864,"station":"SA2KNG Omni UHF/VHF","src":"net","got":"2026-12-26T09:07:55Z"}

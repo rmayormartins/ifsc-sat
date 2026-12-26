@@ -107,3 +107,5 @@
 {"obs":15725826,"t":"2026-12-25T11:50:17Z","gs":2202,"mode":"BPSK","published":1,"read":1,"final":true,"got":"2026-12-25T21:58:01Z"}
 {"obs":15736308,"t":"2026-12-25T06:56:24Z","gs":2107,"mode":"BPSK","published":5,"read":5,"final":true,"got":"2026-12-25T21:58:01Z"}
 {"obs":15727874,"t":"2026-12-25T06:54:37Z","gs":4434,"mode":"BPSK","published":1,"read":1,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15738062,"t":"2026-12-26T06:29:36Z","gs":5389,"mode":"BPSK","published":16,"read":16,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15729718,"t":"2026-12-26T02:25:00Z","gs":2202,"mode":"BPSK","published":3,"read":3,"final":true,"got":"2026-12-26T09:07:55Z"}
