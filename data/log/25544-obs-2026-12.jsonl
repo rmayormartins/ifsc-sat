@@ -100,3 +100,5 @@
 {"obs":15693921,"t":"2026-12-20T08:53:08Z","gs":4084,"mode":"AFSK","published":0,"read":0,"final":true,"station":"Astronomiemuseum Turnstile VHF (Test UHF)","el":23.071267587179378,"baud":1200.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/20/8/15693921/satnogs_15693921_2026-12-20T08-53-08.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15736006,"t":"2026-12-25T04:52:56Z","gs":5404,"mode":"SSTV","published":0,"read":0,"final":false,"got":"2026-12-25T09:33:25Z"}
 {"obs":15736006,"t":"2026-12-25T04:52:56Z","gs":5404,"mode":"SSTV","published":0,"read":0,"final":true,"got":"2026-12-25T21:58:01Z"}
+{"obs":15731122,"t":"2026-12-25T23:32:34Z","gs":4434,"mode":"SSTV","published":1,"read":1,"final":false,"got":"2026-12-26T02:22:53Z"}
+{"obs":15736076,"t":"2026-12-25T10:26:29Z","gs":5389,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-26T02:22:53Z"}

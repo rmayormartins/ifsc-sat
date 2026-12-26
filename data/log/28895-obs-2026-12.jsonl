@@ -100,3 +100,8 @@
 {"obs":15606178,"t":"2026-12-07T11:11:07Z","gs":2987,"mode":"CW","published":9,"read":9,"final":true,"station":"VU2JEK_Nitin","el":87.09601539311025,"baud":0.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/7/11/15606178/satnogs_15606178_2026-12-07T11-11-07.ogg","wf":true,"img":0,"got":"2026-12-24T21:50:35Z"}
 {"obs":15734987,"t":"2026-12-25T09:34:35Z","gs":5024,"mode":"CW","published":0,"read":0,"final":true,"got":"2026-12-25T16:53:20Z"}
 {"obs":15735902,"t":"2026-12-25T02:33:56Z","gs":5404,"mode":"CW","published":2,"read":2,"final":true,"got":"2026-12-25T16:53:20Z"}
+{"obs":15740506,"t":"2026-12-25T17:35:54Z","gs":431,"mode":"CW","published":3,"read":3,"final":true,"got":"2026-12-26T02:22:53Z"}
+{"obs":15740512,"t":"2026-12-25T17:35:54Z","gs":2173,"mode":"CW","published":3,"read":3,"final":true,"got":"2026-12-26T02:22:53Z"}
+{"obs":15740047,"t":"2026-12-25T15:58:59Z","gs":431,"mode":"CW","published":2,"read":2,"final":true,"got":"2026-12-26T02:22:53Z"}
+{"obs":15740052,"t":"2026-12-25T15:58:59Z","gs":2173,"mode":"CW","published":2,"read":2,"final":true,"got":"2026-12-26T02:22:53Z"}
+{"obs":15736621,"t":"2026-12-25T04:13:31Z","gs":2173,"mode":"CW","published":1,"read":1,"final":true,"got":"2026-12-26T02:22:53Z"}

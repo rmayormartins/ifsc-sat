@@ -52,3 +52,4 @@
 {"t":"2026-12-20T16:42:49Z","hex":"60a060a0a66a60a4a66092a6a6e082a0a4a682a86103f02776261c6c201c53495d41524953532d496e7465726e6174696f6e616c2053706163652053746174696f6e3d0d","obs":15683324,"gs":5078,"station":"dm43","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-20T12:51:50Z","hex":"ffff","obs":15692940,"gs":5104,"station":"VK4ATW - Discone","src":"net","got":"2026-12-24T21:50:35Z"}
 {"t":"2026-12-20T12:55:46Z","hex":"5078f1e385b76c268e8d9b0516ee9ce6ba2fcb","obs":15692940,"gs":5104,"station":"VK4ATW - Discone","src":"net","got":"2026-12-24T21:50:35Z"}
+{"t":"2026-12-25T23:42:36Z","hex":"083335b11c671c","obs":15731122,"gs":4434,"station":"JF6FYI Nishikazu_KitaKyushu_QFH (VHF)","src":"net","got":"2026-12-26T02:22:53Z"}

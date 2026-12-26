@@ -1692,3 +1692,4 @@
 {"t":"2026-12-25T17:04:28Z","hex":"82a0b49eaea8e09a9a72a6a2986088a060a69cb0e103f03e435120494f3837","obs":15740197,"gs":4084,"station":"Astronomiemuseum Turnstile VHF (Test UHF)","src":"net","got":"2026-12-25T21:58:01Z"}
 {"t":"2026-12-25T15:35:00Z","hex":"86a240404040e088a060a69cb06103f03a4351202020202020203a534f4e4154452d32202d204772656574696e67732066726f6d207370616365","obs":15740297,"gs":4094,"station":"Sofia SAT Club - LZ1GNU","src":"net","got":"2026-12-25T21:58:01Z"}
 {"t":"2026-12-25T15:31:11Z","hex":"d84e88bdc2c30dbaecb4b2","obs":15725796,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-25T21:58:01Z"}
+{"t":"2026-12-26T01:53:56Z","hex":"71cc075d4fcb00","obs":15736547,"gs":2968,"station":"UX5UL","src":"net","got":"2026-12-26T02:22:53Z"}

@@ -171,3 +171,5 @@
 {"t":"2026-12-25T11:35:07Z","hex":"c0ee15134e065ce25cd93bd65645796749f562fbe34cbe536b4776650412","obs":15739222,"gs":4460,"station":"Sofia SAT Club - Bay Ivan","src":"net","got":"2026-12-25T16:53:20Z"}
 {"t":"2026-12-25T11:34:21Z","hex":"00","obs":15739222,"gs":4460,"station":"Sofia SAT Club - Bay Ivan","src":"net","got":"2026-12-25T16:53:20Z"}
 {"t":"2026-12-25T11:37:57Z","hex":"e0f6485000d6b8928ab2754cb5","obs":15730978,"gs":2968,"station":"UX5UL","src":"net","got":"2026-12-25T16:53:20Z"}
+{"t":"2026-12-25T22:17:14Z","hex":"d09ee8cf78ba","obs":15742323,"gs":4349,"station":"Sofia SAT Club - Hadji Boby UHF","src":"net","got":"2026-12-26T02:22:53Z"}
+{"t":"2026-12-25T22:14:47Z","hex":"80366069","obs":15742323,"gs":4349,"station":"Sofia SAT Club - Hadji Boby UHF","src":"net","got":"2026-12-26T02:22:53Z"}
