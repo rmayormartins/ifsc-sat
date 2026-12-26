@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T19:45:07Z",
+ "updated": "2026-12-26T23:05:21Z",
  "satellites": [
   {
    "norad": 60237,
    "name": "GRBBeta",
    "frames": 300,
    "obs": 60,
-   "last": "2026-12-26T18:27:15Z",
-   "updated": "2026-12-26T19:45:07Z"
+   "last": "2026-12-26T21:22:35Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 59112,
@@ -15,15 +15,15 @@
    "frames": 300,
    "obs": 60,
    "last": "2026-12-26T09:26:14Z",
-   "updated": "2026-12-26T19:45:07Z"
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 39444,
    "name": "FUNcube-1 (AO-73)",
-   "frames": 146,
+   "frames": 148,
    "obs": 60,
-   "last": "2026-12-26T13:19:10Z",
-   "updated": "2026-12-26T19:45:07Z"
+   "last": "2026-12-26T20:03:17Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 25544,
@@ -37,41 +37,41 @@
    "norad": 43803,
    "name": "JY1Sat",
    "frames": 0,
-   "obs": 33,
+   "obs": 34,
    "last": null,
-   "updated": "2026-12-26T15:44:02Z"
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 57172,
    "name": "UmKA-1",
-   "frames": 237,
+   "frames": 286,
    "obs": 60,
-   "last": "2026-12-26T15:38:40Z",
-   "updated": "2026-12-26T19:45:07Z"
+   "last": "2026-12-26T21:36:17Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 57175,
    "name": "CUBEBEL-2",
    "frames": 300,
    "obs": 60,
-   "last": "2026-12-26T18:37:34Z",
-   "updated": "2026-12-26T19:45:07Z"
+   "last": "2026-12-26T21:41:58Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 62391,
    "name": "LASARsat",
    "frames": 300,
    "obs": 60,
-   "last": "2026-12-26T19:28:20Z",
-   "updated": "2026-12-26T19:45:07Z"
+   "last": "2026-12-26T22:24:05Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 62394,
    "name": "CroCube",
-   "frames": 252,
+   "frames": 256,
    "obs": 60,
-   "last": "2026-12-26T18:47:36Z",
-   "updated": "2026-12-26T19:45:07Z"
+   "last": "2026-12-26T23:12:05Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 64880,
@@ -79,39 +79,39 @@
    "frames": 48,
    "obs": 24,
    "last": "2026-12-26T19:43:39Z",
-   "updated": "2026-12-26T19:45:07Z"
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 64890,
    "name": "Geoscan-2",
    "frames": 300,
-   "obs": 18,
-   "last": "2026-12-26T13:35:42Z",
-   "updated": "2026-12-26T19:45:07Z"
+   "obs": 19,
+   "last": "2026-12-26T20:25:02Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 66778,
    "name": "Foresail-1p",
-   "frames": 0,
-   "obs": 32,
-   "last": null,
-   "updated": "2026-12-24T22:00:25Z"
+   "frames": 3,
+   "obs": 33,
+   "last": "2026-12-26T21:35:47Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 67291,
    "name": "QMR-KWT 2",
-   "frames": 58,
+   "frames": 88,
    "obs": 60,
-   "last": "2026-12-26T07:19:59Z",
-   "updated": "2026-12-26T09:07:55Z"
+   "last": "2026-12-26T21:01:32Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 69015,
    "name": "FrontierSat",
    "frames": 300,
    "obs": 60,
-   "last": "2026-12-26T09:16:22Z",
-   "updated": "2026-12-26T09:07:55Z"
+   "last": "2026-12-26T22:09:53Z",
+   "updated": "2026-12-26T23:05:21Z"
   },
   {
    "norad": 101101,
