@@ -142,3 +142,5 @@
 {"obs":15743229,"t":"2026-12-26T04:48:44Z","gs":5361,"mode":"GMSK","published":1,"read":1,"final":true,"got":"2026-12-26T15:44:02Z"}
 {"obs":15743354,"t":"2026-12-26T03:21:26Z","gs":2173,"mode":"GMSK","published":380,"read":284,"final":false,"got":"2026-12-26T15:44:02Z"}
 {"obs":15731764,"t":"2026-12-26T03:19:20Z","gs":3702,"mode":"SSTV","published":0,"read":0,"final":true,"got":"2026-12-26T15:44:02Z"}
+{"obs":15737054,"t":"2026-12-26T09:52:39Z","gs":5381,"mode":"GMSK","published":0,"read":0,"final":true,"got":"2026-12-26T19:45:07Z"}
+{"obs":15743354,"t":"2026-12-26T03:21:26Z","gs":2173,"mode":"GMSK","published":380,"read":300,"final":false,"got":"2026-12-26T19:45:07Z"}
