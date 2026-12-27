@@ -115,3 +115,7 @@
 {"obs":15744091,"t":"2026-12-27T08:20:06Z","gs":5137,"mode":"CW","published":2,"read":2,"final":true,"got":"2026-12-27T16:40:06Z"}
 {"obs":15752387,"t":"2026-12-27T03:31:03Z","gs":1466,"mode":"CW","published":2,"read":2,"final":true,"got":"2026-12-27T16:40:06Z"}
 {"obs":15752380,"t":"2026-12-27T03:29:40Z","gs":2173,"mode":"CW","published":3,"read":3,"final":true,"got":"2026-12-27T16:40:06Z"}
+{"obs":15756018,"t":"2026-12-27T16:56:05Z","gs":3855,"mode":"CW","published":0,"read":0,"final":false,"got":"2026-12-27T21:06:01Z"}
+{"obs":15756136,"t":"2026-12-27T16:56:05Z","gs":1466,"mode":"CW","published":0,"read":0,"final":false,"got":"2026-12-27T21:06:01Z"}
+{"obs":15756132,"t":"2026-12-27T16:52:35Z","gs":2173,"mode":"CW","published":1,"read":1,"final":false,"got":"2026-12-27T21:06:01Z"}
+{"obs":15748606,"t":"2026-12-27T03:28:41Z","gs":3855,"mode":"CW","published":1,"read":1,"final":true,"got":"2026-12-27T21:06:01Z"}

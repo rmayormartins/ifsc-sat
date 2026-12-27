@@ -124,3 +124,5 @@
 {"obs":15737915,"t":"2026-12-27T03:49:15Z","gs":2202,"mode":"BPSK","published":7,"read":7,"final":true,"got":"2026-12-27T16:40:06Z"}
 {"obs":15737914,"t":"2026-12-27T02:14:50Z","gs":2202,"mode":"BPSK","published":5,"read":5,"final":true,"got":"2026-12-27T16:40:06Z"}
 {"obs":15736064,"t":"2026-12-25T06:39:57Z","gs":5389,"mode":"USB","published":0,"read":0,"final":true,"got":"2026-12-27T16:40:06Z"}
+{"obs":15741376,"t":"2026-12-27T14:38:18Z","gs":2202,"mode":"BPSK","published":33,"read":33,"final":true,"got":"2026-12-27T21:06:01Z"}
+{"obs":15741373,"t":"2026-12-27T13:03:00Z","gs":2202,"mode":"BPSK","published":13,"read":13,"final":true,"got":"2026-12-27T21:06:01Z"}

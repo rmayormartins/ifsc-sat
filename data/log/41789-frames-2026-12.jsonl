@@ -1254,3 +1254,12 @@
 {"t":"2026-12-27T12:41:17Z","hex":"414c314e0054000a030a2ef012671087032f03","obs":15752006,"gs":5376,"station":"GB-WY","src":"net","got":"2026-12-27T16:40:06Z"}
 {"t":"2026-12-27T12:41:17Z","hex":"414c314e0053000b030a21f012571b8000005003","obs":15752006,"gs":5376,"station":"GB-WY","src":"net","got":"2026-12-27T16:40:06Z"}
 {"t":"2026-12-27T12:41:17Z","hex":"414c314e00520017030a05011209952f00001b206b06010015e2755700090000","obs":15752006,"gs":5376,"station":"GB-WY","src":"net","got":"2026-12-27T16:40:06Z"}
+{"t":"2026-12-27T20:57:46Z","hex":"414c314e00fd0017030a05011209f3a300005120ba0601007356765700090000","obs":15753245,"gs":5049,"station":"JF6FYI Nishikazu_KitaKyushu_3-ele Yagi (UHF)","src":"net","got":"2026-12-27T21:06:01Z"}
+{"t":"2026-12-27T20:57:47Z","hex":"414c314e0002000b030a21f0125318000000f90e","obs":15753245,"gs":5049,"station":"JF6FYI Nishikazu_KitaKyushu_3-ele Yagi (UHF)","src":"net","got":"2026-12-27T21:06:01Z"}
+{"t":"2026-12-27T20:57:46Z","hex":"414c314e00fe000b030a21f0125306200000f60e","obs":15753245,"gs":5049,"station":"JF6FYI Nishikazu_KitaKyushu_3-ele Yagi (UHF)","src":"net","got":"2026-12-27T21:06:01Z"}
+{"t":"2026-12-27T20:57:47Z","hex":"414c314e00ff000a030a2ef0129d1095032703","obs":15753245,"gs":5049,"station":"JF6FYI Nishikazu_KitaKyushu_3-ele Yagi (UHF)","src":"net","got":"2026-12-27T21:06:01Z"}
+{"t":"2026-12-27T20:57:47Z","hex":"414c314e00010017030a05011209f3a300005120ba0601007356765700090000","obs":15753245,"gs":5049,"station":"JF6FYI Nishikazu_KitaKyushu_3-ele Yagi (UHF)","src":"net","got":"2026-12-27T21:06:01Z"}
+{"t":"2026-12-27T20:57:46Z","hex":"414c314e00fb000b030a21f0125317800000f30e","obs":15753245,"gs":5049,"station":"JF6FYI Nishikazu_KitaKyushu_3-ele Yagi (UHF)","src":"net","got":"2026-12-27T21:06:01Z"}
+{"t":"2026-12-27T20:57:45Z","hex":"414c314e00f9000a030a2ef012a00698032703","obs":15753245,"gs":5049,"station":"JF6FYI Nishikazu_KitaKyushu_3-ele Yagi (UHF)","src":"net","got":"2026-12-27T21:06:01Z"}
+{"t":"2026-12-27T20:57:46Z","hex":"414c314e00fa0017030a05011209f2a300005120ba0601007256765700090000","obs":15753245,"gs":5049,"station":"JF6FYI Nishikazu_KitaKyushu_3-ele Yagi (UHF)","src":"net","got":"2026-12-27T21:06:01Z"}
+{"t":"2026-12-27T20:57:46Z","hex":"414c314e00fc000a030a2ef012831096032703","obs":15753245,"gs":5049,"station":"JF6FYI Nishikazu_KitaKyushu_3-ele Yagi (UHF)","src":"net","got":"2026-12-27T21:06:01Z"}
