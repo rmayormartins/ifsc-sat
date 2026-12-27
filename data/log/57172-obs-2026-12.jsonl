@@ -203,3 +203,16 @@
 {"obs":15745951,"t":"2026-12-26T11:42:42Z","gs":2535,"mode":"GMSK USP","published":0,"read":0,"final":true,"got":"2026-12-26T23:05:21Z"}
 {"obs":15738786,"t":"2026-12-25T20:16:47Z","gs":3677,"mode":"GMSK USP","published":0,"read":0,"final":true,"got":"2026-12-26T23:05:21Z"}
 {"obs":15734766,"t":"2026-12-25T09:35:28Z","gs":3677,"mode":"GMSK USP","published":0,"read":0,"final":true,"got":"2026-12-26T23:05:21Z"}
+{"obs":15747719,"t":"2026-12-27T02:13:38Z","gs":4803,"mode":"SSTV","published":5,"read":5,"final":false,"got":"2026-12-27T02:38:40Z"}
+{"obs":15750670,"t":"2026-12-27T01:19:18Z","gs":4451,"mode":"GMSK USP","published":5,"read":5,"final":false,"got":"2026-12-27T02:38:40Z"}
+{"obs":15747180,"t":"2026-12-27T01:09:13Z","gs":4394,"mode":"GMSK USP","published":6,"read":6,"final":false,"got":"2026-12-27T02:38:40Z"}
+{"obs":15747142,"t":"2026-12-27T01:03:29Z","gs":5049,"mode":"GMSK USP","published":7,"read":7,"final":false,"got":"2026-12-27T02:38:40Z"}
+{"obs":15747367,"t":"2026-12-27T01:02:44Z","gs":2107,"mode":"GMSK USP","published":0,"read":0,"final":false,"got":"2026-12-27T02:38:40Z"}
+{"obs":15749524,"t":"2026-12-26T19:58:27Z","gs":431,"mode":"GMSK USP","published":9,"read":9,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15749530,"t":"2026-12-26T19:58:27Z","gs":2173,"mode":"GMSK USP","published":8,"read":8,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15737796,"t":"2026-12-26T19:57:55Z","gs":2029,"mode":"GMSK USP","published":7,"read":7,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735844,"t":"2026-12-26T19:56:56Z","gs":5238,"mode":"SSTV","published":0,"read":0,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15743029,"t":"2026-12-26T19:56:36Z","gs":2154,"mode":"GMSK USP","published":4,"read":4,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15747334,"t":"2026-12-26T19:56:18Z","gs":5206,"mode":"GMSK USP","published":0,"read":0,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15744206,"t":"2026-12-26T19:56:17Z","gs":3677,"mode":"GMSK USP","published":0,"read":0,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15750168,"t":"2026-12-26T19:55:01Z","gs":3045,"mode":"GMSK USP","published":19,"read":19,"final":true,"got":"2026-12-27T02:38:40Z"}

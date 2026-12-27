@@ -17,3 +17,5 @@
 {"obs":15725790,"t":"2026-12-25T09:32:34Z","gs":2202,"mode":"BPSK","published":1,"read":1,"final":false,"got":"2026-12-25T09:33:25Z"}
 {"obs":15725790,"t":"2026-12-25T09:32:34Z","gs":2202,"mode":"BPSK","published":1,"read":1,"final":true,"got":"2026-12-25T16:53:20Z"}
 {"obs":15733776,"t":"2026-12-26T08:02:12Z","gs":2202,"mode":"BPSK","published":1,"read":1,"final":false,"got":"2026-12-26T09:07:55Z"}
+{"obs":15733758,"t":"2026-12-26T09:36:06Z","gs":2202,"mode":"BPSK","published":1,"read":1,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15733776,"t":"2026-12-26T08:02:12Z","gs":2202,"mode":"BPSK","published":1,"read":1,"final":true,"got":"2026-12-27T02:38:40Z"}

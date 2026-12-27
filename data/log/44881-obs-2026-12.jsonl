@@ -14,3 +14,5 @@
 {"obs":15562250,"t":"2026-12-01T20:24:20Z","gs":2202,"mode":"GMSK","published":1,"read":1,"final":true,"station":"EU1AEM","el":34.711746438599974,"baud":4800.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/1/20/15562250/satnogs_15562250_2026-12-01T20-24-20.ogg","wf":true,"img":0,"got":"2026-12-24T21:20:19Z"}
 {"obs":15729731,"t":"2026-12-25T21:03:01Z","gs":2202,"mode":"GMSK","published":1,"read":1,"final":false,"got":"2026-12-25T21:58:01Z"}
 {"obs":15729731,"t":"2026-12-25T21:03:01Z","gs":2202,"mode":"GMSK","published":1,"read":1,"final":true,"got":"2026-12-26T09:07:55Z"}
+{"obs":15742526,"t":"2026-12-26T21:16:30Z","gs":2697,"mode":"CW","published":0,"read":0,"final":false,"got":"2026-12-27T02:38:40Z"}
+{"obs":15733759,"t":"2026-12-26T10:17:31Z","gs":2202,"mode":"GMSK","published":1,"read":1,"final":true,"got":"2026-12-27T02:38:40Z"}

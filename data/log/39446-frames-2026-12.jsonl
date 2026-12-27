@@ -68,3 +68,8 @@
 {"t":"2026-12-26T01:34:14Z","hex":"c9f2cbb79b83","obs":15729548,"gs":1710,"station":"EU1AEM","src":"net","got":"2026-12-26T02:22:53Z"}
 {"t":"2026-12-26T01:30:05Z","hex":"b29e","obs":15729548,"gs":1710,"station":"EU1AEM","src":"net","got":"2026-12-26T02:22:53Z"}
 {"t":"2026-12-26T03:04:37Z","hex":"c8dd63c62c6869b705b881df51bd2bc67ca567c3fc","obs":15743824,"gs":1864,"station":"SA2KNG Omni UHF/VHF","src":"net","got":"2026-12-26T09:07:55Z"}
+{"t":"2026-12-26T15:31:55Z","hex":"a0718c931ed2904b14a8ea09d968","obs":15747805,"gs":5361,"station":"EC4K","src":"net","got":"2026-12-27T02:38:40Z"}
+{"t":"2026-12-26T14:03:02Z","hex":"c0a43bd5e4d1701e73d4be48b495f1270830a24b5c1c7aab2edc3b24decaaf","obs":15747217,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-27T02:38:40Z"}
+{"t":"2026-12-26T14:02:04Z","hex":"3c0faf1d4e962ed34a3f9c0d59","obs":15747217,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-27T02:38:40Z"}
+{"t":"2026-12-26T12:28:33Z","hex":"80","obs":15746920,"gs":1864,"station":"SA2KNG Omni UHF/VHF","src":"net","got":"2026-12-27T02:38:40Z"}
+{"t":"2026-12-26T12:21:48Z","hex":"80281a50342d09988630cf779a","obs":15733589,"gs":1710,"station":"EU1AEM","src":"net","got":"2026-12-27T02:38:40Z"}

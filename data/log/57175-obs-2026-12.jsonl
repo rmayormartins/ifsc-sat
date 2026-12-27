@@ -225,3 +225,14 @@
 {"obs":15735280,"t":"2026-12-26T15:45:36Z","gs":3020,"mode":"FSK","published":4,"read":4,"final":true,"got":"2026-12-26T23:05:21Z"}
 {"obs":15735077,"t":"2026-12-26T15:41:58Z","gs":1461,"mode":"FSK","published":20,"read":20,"final":true,"got":"2026-12-26T23:05:21Z"}
 {"obs":15745963,"t":"2026-12-26T13:25:12Z","gs":2535,"mode":"FSK","published":0,"read":0,"final":true,"got":"2026-12-26T23:05:21Z"}
+{"obs":15739232,"t":"2026-12-27T02:17:03Z","gs":1461,"mode":"FSK","published":16,"read":16,"final":false,"got":"2026-12-27T02:38:40Z"}
+{"obs":15751464,"t":"2026-12-27T01:13:42Z","gs":2107,"mode":"FSK","published":0,"read":0,"final":false,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735444,"t":"2026-12-26T20:06:14Z","gs":1864,"mode":"FSK","published":15,"read":15,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735449,"t":"2026-12-26T20:04:29Z","gs":431,"mode":"FSK","published":2,"read":2,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735433,"t":"2026-12-26T20:04:29Z","gs":2173,"mode":"FSK","published":2,"read":2,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735022,"t":"2026-12-26T20:02:56Z","gs":2029,"mode":"FSK","published":3,"read":3,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735461,"t":"2026-12-26T20:02:47Z","gs":2968,"mode":"FSK","published":13,"read":13,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735469,"t":"2026-12-26T20:02:13Z","gs":2410,"mode":"FSK","published":10,"read":10,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735382,"t":"2026-12-26T20:02:05Z","gs":3282,"mode":"FSK","published":2,"read":2,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735443,"t":"2026-12-26T18:33:32Z","gs":1864,"mode":"FSK","published":2,"read":2,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15735460,"t":"2026-12-26T18:30:00Z","gs":2968,"mode":"FSK","published":2,"read":2,"final":true,"got":"2026-12-27T02:38:40Z"}

@@ -122,3 +122,7 @@
 {"obs":15741838,"t":"2026-12-26T02:36:32Z","gs":5362,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-26T09:07:55Z"}
 {"obs":15747538,"t":"2026-12-26T14:18:21Z","gs":4460,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-26T15:44:02Z"}
 {"obs":15742582,"t":"2026-12-26T04:14:19Z","gs":5364,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-26T15:44:02Z"}
+{"obs":15751978,"t":"2026-12-27T01:18:57Z","gs":1864,"mode":"FSK","published":2,"read":2,"final":false,"got":"2026-12-27T02:38:40Z"}
+{"obs":15748010,"t":"2026-12-26T17:33:15Z","gs":5361,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15746981,"t":"2026-12-26T17:33:15Z","gs":5362,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-27T02:38:40Z"}
+{"obs":15747538,"t":"2026-12-26T14:18:21Z","gs":4460,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-27T02:38:40Z"}
