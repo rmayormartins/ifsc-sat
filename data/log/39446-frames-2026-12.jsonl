@@ -77,3 +77,6 @@
 {"t":"2026-12-27T04:50:50Z","hex":"00e7d6617b896ac1eaf9b7c86849","obs":15751607,"gs":5361,"station":"EC4K","src":"net","got":"2026-12-27T09:30:03Z"}
 {"t":"2026-12-27T03:13:17Z","hex":"0050596927f5","obs":15752076,"gs":1466,"station":"PE0SAT-12","src":"net","got":"2026-12-27T09:30:03Z"}
 {"t":"2026-12-27T03:04:55Z","hex":"00310f74fb19d1e0b30fa3960e4b59340db56de7e07ab7524a4e1a76","obs":15737882,"gs":2029,"station":"EU1AEM","src":"net","got":"2026-12-27T09:30:03Z"}
+{"t":"2026-12-27T15:39:45Z","hex":"e00d352de1990cdebce4c45bd9afdd2eb990beda86205407","obs":15754440,"gs":5362,"station":"EC4K","src":"net","got":"2026-12-27T16:40:06Z"}
+{"t":"2026-12-27T14:04:22Z","hex":"80c256e847188d403db798d5187b05f3fe09ba4b03b73ca0818921c1b52b3c3be4368edec7aaea1d4deec82e15aace0ed1a7fc745c11f6682e24f2db1399e16acd98ce950093c24d1649036e47789bbddc0ba5d9676b","obs":15741336,"gs":2029,"station":"EU1AEM","src":"net","got":"2026-12-27T16:40:06Z"}
+{"t":"2026-12-27T14:05:55Z","hex":"00dbadfc5ed5209dfd242a4a138853a711f9a62b327200684c46acb3c70ef54063e5954657374ba794acbc","obs":15755373,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-27T16:40:06Z"}

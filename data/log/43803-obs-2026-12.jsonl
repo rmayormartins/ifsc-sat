@@ -104,3 +104,4 @@
 {"obs":15740850,"t":"2026-12-25T18:30:00Z","gs":1438,"mode":"USB","published":0,"read":0,"final":true,"got":"2026-12-26T02:22:53Z"}
 {"obs":15740261,"t":"2026-12-25T21:12:34Z","gs":3855,"mode":"BPSK","published":0,"read":0,"final":true,"got":"2026-12-26T15:44:02Z"}
 {"obs":15745865,"t":"2026-12-26T10:05:26Z","gs":2697,"mode":"BPSK","published":0,"read":0,"final":true,"got":"2026-12-26T23:05:21Z"}
+{"obs":15675820,"t":"2026-12-17T16:30:12Z","gs":2987,"mode":"BPSK","published":0,"read":0,"final":true,"got":"2026-12-27T16:40:06Z"}
