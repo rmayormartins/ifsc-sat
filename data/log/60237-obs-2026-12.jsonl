@@ -309,3 +309,17 @@
 {"obs":15756222,"t":"2026-12-27T16:37:44Z","gs":1864,"mode":"GFSK","published":2,"read":2,"final":true,"got":"2026-12-28T01:14:18Z"}
 {"obs":15756131,"t":"2026-12-27T16:35:48Z","gs":2173,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-28T01:14:18Z"}
 {"obs":15756294,"t":"2026-12-27T16:32:55Z","gs":2154,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-28T01:14:18Z"}
+{"obs":15752871,"t":"2026-12-28T04:18:34Z","gs":5042,"mode":"GFSK","published":2,"read":2,"final":false,"got":"2026-12-28T08:14:40Z"}
+{"obs":15756215,"t":"2026-12-28T03:51:42Z","gs":5376,"mode":"GFSK","published":0,"read":0,"final":false,"got":"2026-12-28T08:14:40Z"}
+{"obs":15755285,"t":"2026-12-28T03:29:05Z","gs":5049,"mode":"GFSK","published":1,"read":1,"final":false,"got":"2026-12-28T08:14:40Z"}
+{"obs":15758082,"t":"2026-12-28T03:15:45Z","gs":5307,"mode":"GFSK","published":2,"read":2,"final":false,"got":"2026-12-28T08:14:40Z"}
+{"obs":15756070,"t":"2026-12-28T02:14:08Z","gs":5376,"mode":"GFSK","published":0,"read":0,"final":false,"got":"2026-12-28T08:14:40Z"}
+{"obs":15746044,"t":"2026-12-27T21:31:48Z","gs":342,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2026-12-28T08:14:40Z"}
+{"obs":15756649,"t":"2026-12-27T20:44:21Z","gs":5388,"mode":"GFSK","published":2,"read":2,"final":true,"got":"2026-12-28T08:14:40Z"}
+{"obs":15756800,"t":"2026-12-27T19:54:46Z","gs":1466,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-28T08:14:40Z"}
+{"obs":15750949,"t":"2026-12-27T19:54:20Z","gs":2697,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-28T08:14:40Z"}
+{"obs":15741819,"t":"2026-12-27T19:54:16Z","gs":4768,"mode":"GFSK","published":5,"read":5,"final":true,"got":"2026-12-28T08:14:40Z"}
+{"obs":15745132,"t":"2026-12-27T19:53:48Z","gs":2029,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2026-12-28T08:14:40Z"}
+{"obs":15746041,"t":"2026-12-27T19:53:30Z","gs":342,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2026-12-28T08:14:40Z"}
+{"obs":15756792,"t":"2026-12-27T19:52:44Z","gs":2173,"mode":"GFSK","published":2,"read":2,"final":true,"got":"2026-12-28T08:14:40Z"}
+{"obs":15753926,"t":"2026-12-27T19:32:59Z","gs":5376,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2026-12-28T08:14:40Z"}
