@@ -80,3 +80,8 @@
 {"t":"2026-12-27T15:39:45Z","hex":"e00d352de1990cdebce4c45bd9afdd2eb990beda86205407","obs":15754440,"gs":5362,"station":"EC4K","src":"net","got":"2026-12-27T16:40:06Z"}
 {"t":"2026-12-27T14:04:22Z","hex":"80c256e847188d403db798d5187b05f3fe09ba4b03b73ca0818921c1b52b3c3be4368edec7aaea1d4deec82e15aace0ed1a7fc745c11f6682e24f2db1399e16acd98ce950093c24d1649036e47789bbddc0ba5d9676b","obs":15741336,"gs":2029,"station":"EU1AEM","src":"net","got":"2026-12-27T16:40:06Z"}
 {"t":"2026-12-27T14:05:55Z","hex":"00dbadfc5ed5209dfd242a4a138853a711f9a62b327200684c46acb3c70ef54063e5954657374ba794acbc","obs":15755373,"gs":2173,"station":"PE0SAT-21","src":"net","got":"2026-12-27T16:40:06Z"}
+{"t":"2026-12-28T15:41:39Z","hex":"00e5d6de","obs":15762445,"gs":5364,"station":"EC4K","src":"net","got":"2026-12-28T19:08:09Z"}
+{"t":"2026-12-28T15:40:11Z","hex":"80","obs":15762445,"gs":5364,"station":"EC4K","src":"net","got":"2026-12-28T19:08:09Z"}
+{"t":"2026-12-28T06:50:02Z","hex":"5041a06b3f6e0f10014fca34","obs":15753707,"gs":5042,"station":"LU3ARN","src":"net","got":"2026-12-28T19:08:09Z"}
+{"t":"2026-12-28T06:47:22Z","hex":"40c42de16f31","obs":15753707,"gs":5042,"station":"LU3ARN","src":"net","got":"2026-12-28T19:08:09Z"}
+{"t":"2026-12-28T03:10:44Z","hex":"20393a0294dd2e0eee25766bcf544b98b5a03ed2e705543a224187cb74a61a1c418ee2b6722087","obs":15745177,"gs":2029,"station":"EU1AEM","src":"net","got":"2026-12-28T19:08:09Z"}

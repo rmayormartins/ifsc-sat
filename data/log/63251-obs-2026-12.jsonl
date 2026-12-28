@@ -75,3 +75,4 @@
 {"obs":15749645,"t":"2026-12-27T00:22:26Z","gs":5363,"mode":"BPSK","published":1,"read":1,"final":true,"got":"2026-12-27T09:30:03Z"}
 {"obs":15754031,"t":"2026-12-27T09:36:04Z","gs":1466,"mode":"BPSK","published":0,"read":0,"final":true,"got":"2026-12-27T16:40:06Z"}
 {"obs":15753551,"t":"2026-12-27T08:02:57Z","gs":1864,"mode":"BPSK","published":4,"read":4,"final":true,"got":"2026-12-27T16:40:06Z"}
+{"obs":15761602,"t":"2026-12-28T08:08:42Z","gs":1864,"mode":"BPSK","published":6,"read":6,"final":true,"got":"2026-12-28T19:08:09Z"}
