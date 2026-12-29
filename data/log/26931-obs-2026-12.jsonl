@@ -3,3 +3,4 @@
 {"obs":15589115,"t":"2026-12-05T01:35:03Z","gs":2987,"mode":"AFSK","published":0,"read":0,"final":true,"station":"VU2JEK_Nitin","el":23.626288238631922,"baud":1200.0,"audio":"https://network-satnogs.freetls.fastly.net/media/data_obs/2026/12/5/1/15589115/satnogs_15589115_2026-12-05T01-35-03.ogg","wf":true,"img":0,"got":"2026-12-24T21:20:19Z"}
 {"obs":15747997,"t":"2026-12-27T13:52:54Z","gs":4806,"mode":"AFSK","published":0,"read":0,"final":false,"got":"2026-12-27T16:40:06Z"}
 {"obs":15747997,"t":"2026-12-27T13:52:54Z","gs":4806,"mode":"AFSK","published":0,"read":0,"final":true,"got":"2026-12-27T21:06:01Z"}
+{"obs":15765476,"t":"2026-12-28T18:23:07Z","gs":1438,"mode":"AFSK","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}

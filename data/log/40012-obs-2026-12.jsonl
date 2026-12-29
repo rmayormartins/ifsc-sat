@@ -132,3 +132,5 @@
 {"obs":15750728,"t":"2026-12-27T08:18:48Z","gs":4451,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-27T16:40:06Z"}
 {"obs":15755679,"t":"2026-12-27T14:30:02Z","gs":4349,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-27T21:06:01Z"}
 {"obs":15760636,"t":"2026-12-28T04:40:01Z","gs":5364,"mode":"FSK","published":1,"read":1,"final":true,"got":"2026-12-28T19:08:09Z"}
+{"obs":15753593,"t":"2026-12-29T01:35:00Z","gs":2029,"mode":"FSK","published":2,"read":2,"final":false,"got":"2026-12-29T02:27:45Z"}
+{"obs":15758891,"t":"2026-12-28T20:31:23Z","gs":4451,"mode":"FSK","published":1,"read":1,"final":false,"got":"2026-12-29T02:27:45Z"}

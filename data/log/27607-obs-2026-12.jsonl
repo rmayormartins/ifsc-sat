@@ -171,3 +171,16 @@
 {"obs":15756791,"t":"2026-12-27T19:37:03Z","gs":2173,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-28T19:08:09Z"}
 {"obs":15756022,"t":"2026-12-27T19:36:10Z","gs":3855,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-28T19:08:09Z"}
 {"obs":15747726,"t":"2026-12-27T16:01:30Z","gs":4806,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-28T19:08:09Z"}
+{"obs":15767091,"t":"2026-12-29T00:47:08Z","gs":4803,"mode":"FM","published":0,"read":0,"final":false,"got":"2026-12-29T02:27:45Z"}
+{"obs":15765521,"t":"2026-12-28T19:56:59Z","gs":1466,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15750983,"t":"2026-12-28T19:54:51Z","gs":342,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15765513,"t":"2026-12-28T19:54:24Z","gs":2173,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15765752,"t":"2026-12-28T19:28:52Z","gs":754,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15750982,"t":"2026-12-28T18:16:55Z","gs":342,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15764452,"t":"2026-12-28T18:14:19Z","gs":2173,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15764215,"t":"2026-12-28T16:34:50Z","gs":2173,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15752617,"t":"2026-12-28T16:18:04Z","gs":5137,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15758214,"t":"2026-12-28T16:15:17Z","gs":4326,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15748545,"t":"2026-12-28T13:07:00Z","gs":342,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15748543,"t":"2026-12-28T11:25:00Z","gs":342,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15746043,"t":"2026-12-27T21:17:47Z","gs":342,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}

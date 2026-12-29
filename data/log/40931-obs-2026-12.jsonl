@@ -70,3 +70,7 @@
 {"obs":15750559,"t":"2026-12-27T13:53:40Z","gs":4330,"mode":"AFSK","published":4,"read":4,"final":true,"got":"2026-12-28T19:08:09Z"}
 {"obs":15751451,"t":"2026-12-27T12:15:13Z","gs":4157,"mode":"AFSK","published":5,"read":5,"final":true,"got":"2026-12-28T19:08:09Z"}
 {"obs":15751477,"t":"2026-12-27T10:31:03Z","gs":4157,"mode":"FM","published":0,"read":0,"final":true,"got":"2026-12-28T19:08:09Z"}
+{"obs":15762411,"t":"2026-12-29T00:37:31Z","gs":4451,"mode":"FM","published":1,"read":1,"final":false,"got":"2026-12-29T02:27:45Z"}
+{"obs":15762405,"t":"2026-12-29T00:36:15Z","gs":4163,"mode":"FM","published":0,"read":0,"final":false,"got":"2026-12-29T02:27:45Z"}
+{"obs":15762402,"t":"2026-12-29T00:35:45Z","gs":3852,"mode":"FM","published":0,"read":0,"final":false,"got":"2026-12-29T02:27:45Z"}
+{"obs":15758527,"t":"2026-12-28T14:13:17Z","gs":4330,"mode":"AFSK","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}

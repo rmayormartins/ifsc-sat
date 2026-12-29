@@ -1483,3 +1483,11 @@
 {"t":"2026-12-28T08:39:46Z","hex":"414c314e007b000a030a2ef0123d108e032e03","obs":15761553,"gs":2178,"station":"DIYSATELLITE","src":"net","got":"2026-12-28T19:08:09Z"}
 {"t":"2026-12-28T08:39:46Z","hex":"414c314e007c0017030a050112097b480100f71f93100100fbfa765700090000","obs":15761553,"gs":2178,"station":"DIYSATELLITE","src":"net","got":"2026-12-28T19:08:09Z"}
 {"t":"2026-12-28T08:39:47Z","hex":"414c314e007d000b030a21f012540ac000006d1f","obs":15761553,"gs":2178,"station":"DIYSATELLITE","src":"net","got":"2026-12-28T19:08:09Z"}
+{"t":"2026-12-29T00:09:46Z","hex":"414c314e0052000b030a21f01253ff8000003935","obs":15767137,"gs":5259,"station":"KJ5SKR Las Cruces","src":"net","got":"2026-12-29T02:27:45Z"}
+{"t":"2026-12-28T22:36:44Z","hex":"414c314e001d000a030a2ef012860698032603","obs":15763998,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-29T02:27:45Z"}
+{"t":"2026-12-28T22:35:16Z","hex":"414c314e001c000b030a21f01254fe0000000233","obs":15763998,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-29T02:27:45Z"}
+{"t":"2026-12-28T22:35:16Z","hex":"414c314e001a000a030a2ef012691097032603","obs":15763998,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-29T02:27:45Z"}
+{"t":"2026-12-28T22:35:15Z","hex":"414c314e0017000a030a2ef0128c1097032603","obs":15763998,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-29T02:27:45Z"}
+{"t":"2026-12-28T22:35:15Z","hex":"414c314e00150017030a050112094d0c0200512086060100cdbe775700090000","obs":15763998,"gs":5130,"station":"Antenna Test Lab Co 436 MHz RHCP Patch","src":"net","got":"2026-12-29T02:27:45Z"}
+{"t":"2026-12-28T21:36:46Z","hex":"414c314e00b9000b030a21f01254ffe00000a031","obs":15758897,"gs":4451,"station":"(¯`·._.·(¯`·._.· I LOVE BALI ·._.·´¯)·._.·´¯)","src":"net","got":"2026-12-29T02:27:45Z"}
+{"t":"2026-12-28T21:36:46Z","hex":"414c314e00bc000b030a21f01254f8200000a331","obs":15758897,"gs":4451,"station":"(¯`·._.·(¯`·._.· I LOVE BALI ·._.·´¯)·._.·´¯)","src":"net","got":"2026-12-29T02:27:45Z"}
