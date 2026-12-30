@@ -137,3 +137,4 @@
 {"obs":15768074,"t":"2026-12-29T02:47:01Z","gs":2173,"mode":"CW","published":0,"read":0,"final":true,"got":"2026-12-29T10:04:57Z"}
 {"obs":15763820,"t":"2026-12-29T01:30:51Z","gs":5376,"mode":"CW","published":2,"read":2,"final":true,"got":"2026-12-29T10:04:57Z"}
 {"obs":15768963,"t":"2026-12-29T06:45:24Z","gs":2535,"mode":"CW","published":2,"read":2,"final":true,"got":"2026-12-29T18:06:07Z"}
+{"obs":15771492,"t":"2026-12-30T00:19:51Z","gs":5376,"mode":"CW","published":5,"read":5,"final":false,"got":"2026-12-30T03:45:58Z"}

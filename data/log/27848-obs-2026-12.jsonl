@@ -136,3 +136,7 @@
 {"obs":15760518,"t":"2026-12-28T15:46:46Z","gs":5376,"mode":"CW","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
 {"obs":15767857,"t":"2026-12-29T01:23:25Z","gs":754,"mode":"CW","published":2,"read":2,"final":true,"got":"2026-12-29T10:04:57Z"}
 {"obs":15752630,"t":"2026-12-28T22:04:29Z","gs":5137,"mode":"CW","published":0,"read":0,"final":true,"got":"2026-12-29T10:04:57Z"}
+{"obs":15776152,"t":"2026-12-30T01:10:02Z","gs":5376,"mode":"CW","published":0,"read":0,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15771494,"t":"2026-12-30T01:03:47Z","gs":5376,"mode":"CW","published":5,"read":5,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15771109,"t":"2026-12-29T23:26:12Z","gs":5376,"mode":"CW","published":1,"read":1,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15768215,"t":"2026-12-29T13:41:25Z","gs":5376,"mode":"CW","published":6,"read":6,"final":true,"got":"2026-12-30T03:45:58Z"}

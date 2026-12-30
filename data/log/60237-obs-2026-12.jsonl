@@ -413,3 +413,13 @@
 {"obs":15764239,"t":"2026-12-29T12:57:21Z","gs":1167,"mode":"GFSK","published":92,"read":92,"final":true,"got":"2026-12-29T23:43:18Z"}
 {"obs":15769837,"t":"2026-12-29T12:57:21Z","gs":342,"mode":"GFSK","published":10,"read":10,"final":true,"got":"2026-12-29T23:43:18Z"}
 {"obs":15770880,"t":"2026-12-29T12:34:45Z","gs":2178,"mode":"GFSK","published":2,"read":2,"final":true,"got":"2026-12-29T23:43:18Z"}
+{"obs":15772187,"t":"2026-12-30T03:37:21Z","gs":5376,"mode":"GFSK","published":6,"read":6,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15771441,"t":"2026-12-30T03:11:54Z","gs":5292,"mode":"GFSK","published":0,"read":0,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15771832,"t":"2026-12-30T01:59:21Z","gs":5376,"mode":"GFSK","published":3,"read":3,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15770122,"t":"2026-12-29T20:58:44Z","gs":5376,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15773129,"t":"2026-12-29T20:28:26Z","gs":5388,"mode":"GFSK","published":3,"read":3,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15769849,"t":"2026-12-29T19:38:53Z","gs":342,"mode":"GFSK","published":15,"read":15,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15773198,"t":"2026-12-29T18:03:38Z","gs":4272,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15769576,"t":"2026-12-29T18:01:40Z","gs":3282,"mode":"GFSK","published":13,"read":13,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15757699,"t":"2026-12-29T18:01:32Z","gs":2029,"mode":"GFSK","published":16,"read":16,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15768657,"t":"2026-12-29T18:00:57Z","gs":3677,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}

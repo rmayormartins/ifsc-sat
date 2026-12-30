@@ -143,3 +143,17 @@
 {"obs":15748541,"t":"2026-12-28T09:17:22Z","gs":342,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
 {"obs":15747817,"t":"2026-12-28T02:30:35Z","gs":4803,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
 {"obs":15746045,"t":"2026-12-27T21:44:02Z","gs":342,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15776104,"t":"2026-12-30T00:49:00Z","gs":2107,"mode":"AFSK","published":0,"read":0,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15774057,"t":"2026-12-29T21:12:30Z","gs":2173,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15767851,"t":"2026-12-29T21:09:19Z","gs":4954,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15769851,"t":"2026-12-29T21:08:44Z","gs":342,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15770196,"t":"2026-12-29T10:31:14Z","gs":1466,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15755231,"t":"2026-12-29T10:30:52Z","gs":342,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15770191,"t":"2026-12-29T10:28:50Z","gs":2173,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15766976,"t":"2026-12-29T10:28:43Z","gs":3677,"mode":"BPSK","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15761046,"t":"2026-12-29T05:21:39Z","gs":5376,"mode":"AFSK","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15752636,"t":"2026-12-29T02:12:08Z","gs":5137,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15760695,"t":"2026-12-28T21:26:46Z","gs":4954,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15750985,"t":"2026-12-28T21:26:15Z","gs":342,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15760527,"t":"2026-12-28T19:55:14Z","gs":3677,"mode":"BPSK","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15751763,"t":"2026-12-28T18:43:35Z","gs":5243,"mode":"FMN","published":0,"read":0,"final":true,"got":"2026-12-30T03:45:58Z"}

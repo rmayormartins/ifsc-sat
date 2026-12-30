@@ -187,3 +187,15 @@
 {"obs":15758824,"t":"2026-12-28T14:36:46Z","gs":4451,"mode":"BPSK","published":8,"read":8,"final":true,"got":"2026-12-29T02:27:45Z"}
 {"obs":15759601,"t":"2026-12-28T14:26:47Z","gs":4394,"mode":"BPSK","published":10,"read":10,"final":true,"got":"2026-12-29T02:27:45Z"}
 {"obs":15759555,"t":"2026-12-28T14:21:24Z","gs":5049,"mode":"BPSK","published":18,"read":18,"final":true,"got":"2026-12-29T02:27:45Z"}
+{"obs":15768484,"t":"2026-12-30T03:46:20Z","gs":5137,"mode":"BPSK","published":2,"read":2,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15774860,"t":"2026-12-30T03:10:07Z","gs":4451,"mode":"BPSK","published":11,"read":11,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15768410,"t":"2026-12-30T02:34:06Z","gs":5042,"mode":"BPSK","published":2,"read":2,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15774806,"t":"2026-12-29T23:03:44Z","gs":2173,"mode":"BPSK","published":13,"read":13,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15769033,"t":"2026-12-29T23:03:42Z","gs":91,"mode":"BPSK","published":0,"read":0,"final":false,"got":"2026-12-30T03:45:58Z"}
+{"obs":15774779,"t":"2026-12-29T21:32:12Z","gs":4349,"mode":"BPSK","published":16,"read":16,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15774717,"t":"2026-12-29T21:31:52Z","gs":4460,"mode":"BPSK","published":18,"read":18,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15774538,"t":"2026-12-29T21:28:56Z","gs":2968,"mode":"BPSK","published":13,"read":13,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15760366,"t":"2026-12-29T14:53:29Z","gs":5137,"mode":"BPSK","published":2,"read":2,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15768819,"t":"2026-12-29T05:22:29Z","gs":2987,"mode":"BPSK","published":16,"read":16,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15766849,"t":"2026-12-29T02:04:43Z","gs":2535,"mode":"BPSK","published":8,"read":8,"final":true,"got":"2026-12-30T03:45:58Z"}
+{"obs":15753525,"t":"2026-12-28T22:06:05Z","gs":2029,"mode":"BPSK","published":13,"read":13,"final":true,"got":"2026-12-30T03:45:58Z"}

@@ -87,3 +87,4 @@
 {"t":"2026-12-28T03:10:44Z","hex":"20393a0294dd2e0eee25766bcf544b98b5a03ed2e705543a224187cb74a61a1c418ee2b6722087","obs":15745177,"gs":2029,"station":"EU1AEM","src":"net","got":"2026-12-28T19:08:09Z"}
 {"t":"2026-12-29T06:54:12Z","hex":"30ab1efbdd21827c4976e592a7247b64dc49eeefecb0bc876df34a7989216127693559bc","obs":15761536,"gs":5042,"station":"LU3ARN","src":"net","got":"2026-12-29T10:04:57Z"}
 {"t":"2026-12-29T04:58:38Z","hex":"603dad80ede34a","obs":15767548,"gs":5364,"station":"EC4K","src":"net","got":"2026-12-29T10:04:57Z"}
+{"t":"2026-12-29T15:41:42Z","hex":"0622a782090953399507c4cb42e374d482e4362c6eacc0b25ba1a5d740ad7c46d8bc02eb69bdd30f317f28bdabcf8d159144c1c799eddc4415c84949102db556756e4671b8c3e0cbbb34","obs":15770464,"gs":5364,"station":"EC4K","src":"net","got":"2026-12-30T03:45:58Z"}
