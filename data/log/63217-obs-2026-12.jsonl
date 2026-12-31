@@ -226,3 +226,4 @@
 {"obs":15777606,"t":"2026-12-30T08:03:32Z","gs":2968,"mode":"BPSK","published":37,"read":37,"final":true,"got":"2026-12-31T14:56:23Z"}
 {"obs":15773852,"t":"2026-12-30T06:52:51Z","gs":5376,"mode":"BPSK","published":33,"read":33,"final":true,"got":"2026-12-31T14:56:23Z"}
 {"obs":15771352,"t":"2026-12-29T23:06:56Z","gs":3855,"mode":"BPSK","published":0,"read":0,"final":true,"got":"2026-12-31T14:56:23Z"}
+{"obs":15784760,"t":"2026-12-31T10:31:55Z","gs":5362,"mode":"BPSK","published":1,"read":1,"final":true,"got":"2026-12-31T21:26:06Z"}
