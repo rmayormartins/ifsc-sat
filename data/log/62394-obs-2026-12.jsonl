@@ -378,3 +378,16 @@
 {"obs":15778202,"t":"2026-12-30T11:56:39Z","gs":5388,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2026-12-30T18:31:59Z"}
 {"obs":15763104,"t":"2026-12-30T11:09:30Z","gs":2410,"mode":"GFSK","published":8,"read":8,"final":true,"got":"2026-12-30T18:31:59Z"}
 {"obs":15775355,"t":"2026-12-30T09:37:35Z","gs":5427,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-30T18:31:59Z"}
+{"obs":15778401,"t":"2026-12-30T21:59:39Z","gs":5376,"mode":"GFSK","published":4,"read":4,"final":false,"got":"2026-12-31T00:07:35Z"}
+{"obs":15769882,"t":"2026-12-30T17:32:16Z","gs":342,"mode":"GFSK","published":2,"read":2,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15769880,"t":"2026-12-30T15:55:48Z","gs":342,"mode":"GFSK","published":10,"read":10,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15780069,"t":"2026-12-30T15:55:40Z","gs":5362,"mode":"GFSK","published":2,"read":2,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15779219,"t":"2026-12-30T15:09:02Z","gs":5388,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15779451,"t":"2026-12-30T14:25:10Z","gs":2968,"mode":"GFSK","published":2,"read":2,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15779757,"t":"2026-12-30T14:24:53Z","gs":4349,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15776649,"t":"2026-12-30T14:23:41Z","gs":3282,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15763968,"t":"2026-12-30T14:21:10Z","gs":2410,"mode":"GFSK","published":11,"read":11,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15773213,"t":"2026-12-30T14:19:58Z","gs":91,"mode":"CW","published":0,"read":0,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15779091,"t":"2026-12-30T12:48:46Z","gs":2968,"mode":"GFSK","published":7,"read":7,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15775188,"t":"2026-12-30T12:47:10Z","gs":3677,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2026-12-31T00:07:35Z"}
+{"obs":15763591,"t":"2026-12-30T12:45:10Z","gs":2410,"mode":"GFSK","published":10,"read":10,"final":true,"got":"2026-12-31T00:07:35Z"}
