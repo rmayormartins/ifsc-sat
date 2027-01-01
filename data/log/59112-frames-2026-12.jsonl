@@ -3632,3 +3632,22 @@
 {"t":"2026-12-31T03:19:23Z","hex":"0057f53c7e1ed2bcdf0f38","obs":15769553,"gs":2202,"station":"EU1AEM","src":"net","got":"2026-12-31T06:33:03Z"}
 {"t":"2026-12-31T03:20:20Z","hex":"549ea03d0dfeede88db624","obs":15783761,"gs":4084,"station":"Astronomiemuseum Turnstile VHF (Test UHF)","src":"net","got":"2026-12-31T06:33:03Z"}
 {"t":"2026-12-31T03:20:08Z","hex":"002c57","obs":15783761,"gs":4084,"station":"Astronomiemuseum Turnstile VHF (Test UHF)","src":"net","got":"2026-12-31T06:33:03Z"}
+{"t":"2026-12-31T21:17:32Z","hex":"903947c5","obs":15782785,"gs":4451,"station":"(¯`·._.·(¯`·._.· I LOVE BALI ·._.·´¯)·._.·´¯)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T17:19:07Z","hex":"00d2101008027493ccabb0d10b42586d","obs":15787870,"gs":4084,"station":"Astronomiemuseum Turnstile VHF (Test UHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T17:19:07Z","hex":"dc96b59961f978","obs":15787870,"gs":4084,"station":"Astronomiemuseum Turnstile VHF (Test UHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T15:49:26Z","hex":"e0a4b5a12ed432e28a203c28","obs":15773657,"gs":2029,"station":"EU1AEM","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T15:51:50Z","hex":"6071f60d7b204fd9731e35207212d5dd","obs":15787026,"gs":4073,"station":"Eldrún","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T15:48:00Z","hex":"86a240404040e088a060a69cb06103f03a4351202020202020203a534f4e4154452d32202d204772656574696e67732066726f6d207370616365","obs":15773777,"gs":2202,"station":"EU1AEM","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T15:50:43Z","hex":"86a240404040e0a66a62908c406088a060a69cb0e103f03d343632352e39304e2f30313533362e363045793733272056696120536174656c6c697465207b5549535335347d","obs":15773777,"gs":2202,"station":"EU1AEM","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T15:48:43Z","hex":"82a09e8e6e6e60b29e66a08e8c6e88a060a69cb08103f0212f3834355255356b5630202021","obs":15773777,"gs":2202,"station":"EU1AEM","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T14:17:06Z","hex":"e0c8c33b01c14cabd6","obs":15779830,"gs":2968,"station":"UX5UL","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:18:45Z","hex":"86a240404040e094966c88b0886088a060a69cb0e103f0435120504d3533","obs":15784343,"gs":2107,"station":"JH4XSY-pi","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:19:24Z","hex":"82a0a4a64040e0949664b0b0966088a060a69cb0e103f03d333532382e33374e2f31333732382e3134452d3d504d3835524c3d207b5549535335347d","obs":15780142,"gs":5292,"station":"JF6FYI Nishikazu_Kumamoto_ATA(VHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:18:45Z","hex":"86a240404040e094966c88b0886088a060a69cb0e103f0435120504d3533","obs":15780142,"gs":5292,"station":"JF6FYI Nishikazu_Kumamoto_ATA(VHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:19:15Z","hex":"86a240404040e09496688890a86088a060a69cb0e103f03a4a4b3258584b2020203a35393920504d3534","obs":15780142,"gs":5292,"station":"JF6FYI Nishikazu_Kumamoto_ATA(VHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:18:39Z","hex":"86a240404040e09496688890a86088a060a69cb0e103f03a445030534e582020203a35393920504d3534","obs":15780142,"gs":5292,"station":"JF6FYI Nishikazu_Kumamoto_ATA(VHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:18:53Z","hex":"82a0a4a64040e0949664b0b0966088a060a69cb0e103f03a4a4b344448542020203a35393920504d3835","obs":15780142,"gs":5292,"station":"JF6FYI Nishikazu_Kumamoto_ATA(VHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:18:41Z","hex":"82a0a4a64040e0949664b0b0966088a060a69cb0e103f03d333532382e33374e2f31333732382e3134452d3d504d3835524c3d207b5549535335347d","obs":15780142,"gs":5292,"station":"JF6FYI Nishikazu_Kumamoto_ATA(VHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:19:16Z","hex":"9496688890a8e0948c62a0a8aaec88a060a69cb0e103f035393920504d3935","obs":15780142,"gs":5292,"station":"JF6FYI Nishikazu_Kumamoto_ATA(VHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:19:10Z","hex":"86a240404040e094966c88b0886088a060a69cb0e103f0435120504d3533","obs":15780142,"gs":5292,"station":"JF6FYI Nishikazu_Kumamoto_ATA(VHF)","src":"net","got":"2027-01-01T02:13:07Z"}
+{"t":"2026-12-31T08:18:36Z","hex":"86a240404040e09496688890a86088a060a69cb0e103f03a445030534e582020203a35393920504d3534","obs":15780142,"gs":5292,"station":"JF6FYI Nishikazu_Kumamoto_ATA(VHF)","src":"net","got":"2027-01-01T02:13:07Z"}

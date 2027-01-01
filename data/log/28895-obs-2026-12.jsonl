@@ -152,3 +152,4 @@
 {"obs":15754925,"t":"2026-12-27T16:55:01Z","gs":4604,"mode":"CW","published":3,"read":3,"final":true,"got":"2026-12-31T21:26:06Z"}
 {"obs":15751103,"t":"2026-12-27T03:31:35Z","gs":4604,"mode":"CW","published":3,"read":3,"final":true,"got":"2026-12-31T21:26:06Z"}
 {"obs":15746866,"t":"2026-12-26T16:28:08Z","gs":4604,"mode":"CW","published":2,"read":2,"final":true,"got":"2026-12-31T21:26:06Z"}
+{"obs":15776761,"t":"2026-12-31T21:58:54Z","gs":5137,"mode":"CW","published":1,"read":1,"final":false,"got":"2027-01-01T02:13:07Z"}
