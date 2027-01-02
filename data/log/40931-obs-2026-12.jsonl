@@ -124,3 +124,6 @@
 {"obs":15786182,"t":"2026-12-31T16:53:49Z","gs":5436,"mode":"FM","published":0,"read":0,"final":true,"got":"2027-01-01T02:13:07Z"}
 {"obs":15787839,"t":"2026-12-31T15:18:39Z","gs":4157,"mode":"FM","published":0,"read":0,"final":true,"got":"2027-01-01T02:13:07Z"}
 {"obs":15787840,"t":"2026-12-31T15:10:48Z","gs":5433,"mode":"FM","published":0,"read":0,"final":true,"got":"2027-01-01T02:13:07Z"}
+{"obs":15786186,"t":"2026-12-31T23:51:14Z","gs":5436,"mode":"FM","published":0,"read":0,"final":true,"got":"2027-01-02T03:31:43Z"}
+{"obs":15775649,"t":"2026-12-31T22:15:47Z","gs":4157,"mode":"AFSK","published":4,"read":4,"final":true,"got":"2027-01-02T03:31:43Z"}
+{"obs":15783096,"t":"2026-12-31T22:08:45Z","gs":5433,"mode":"AFSK","published":3,"read":3,"final":true,"got":"2027-01-02T03:31:43Z"}

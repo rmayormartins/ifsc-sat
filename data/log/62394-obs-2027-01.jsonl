@@ -33,3 +33,7 @@
 {"obs":15794050,"t":"2027-01-01T12:09:38Z","gs":2173,"mode":"GFSK","published":1,"read":1,"final":true,"got":"2027-01-01T22:55:47Z"}
 {"obs":15779384,"t":"2027-01-01T12:08:20Z","gs":2410,"mode":"GFSK","published":16,"read":16,"final":true,"got":"2027-01-01T22:55:47Z"}
 {"obs":15788462,"t":"2027-01-01T12:06:12Z","gs":342,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2027-01-01T22:55:47Z"}
+{"obs":15793962,"t":"2027-01-01T21:22:44Z","gs":5376,"mode":"GFSK","published":3,"read":3,"final":true,"got":"2027-01-02T03:31:43Z"}
+{"obs":15793554,"t":"2027-01-01T19:46:33Z","gs":5376,"mode":"GFSK","published":3,"read":3,"final":true,"got":"2027-01-02T03:31:43Z"}
+{"obs":15793303,"t":"2027-01-01T18:10:36Z","gs":5376,"mode":"GFSK","published":7,"read":7,"final":true,"got":"2027-01-02T03:31:43Z"}
+{"obs":15796097,"t":"2027-01-01T18:05:54Z","gs":754,"mode":"GFSK","published":0,"read":0,"final":true,"got":"2027-01-02T03:31:43Z"}

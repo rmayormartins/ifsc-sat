@@ -1,3 +1,5 @@
 {"obs":15791524,"t":"2027-01-01T01:13:28Z","gs":754,"mode":"CW","published":0,"read":0,"final":false,"got":"2027-01-01T02:13:07Z"}
 {"obs":15791524,"t":"2027-01-01T01:13:28Z","gs":754,"mode":"CW","published":0,"read":0,"final":true,"got":"2027-01-01T09:51:17Z"}
 {"obs":15784394,"t":"2027-01-01T08:58:04Z","gs":5137,"mode":"CW","published":1,"read":1,"final":true,"got":"2027-01-01T17:47:02Z"}
+{"obs":15795885,"t":"2027-01-01T17:30:51Z","gs":2173,"mode":"CW","published":3,"read":3,"final":true,"got":"2027-01-02T03:31:43Z"}
+{"obs":15794497,"t":"2027-01-01T12:10:19Z","gs":754,"mode":"CW","published":0,"read":0,"final":true,"got":"2027-01-02T03:31:43Z"}
