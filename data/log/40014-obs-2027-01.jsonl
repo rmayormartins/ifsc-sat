@@ -1,2 +1,4 @@
 {"obs":15798257,"t":"2027-01-01T23:38:09Z","gs":2173,"mode":"FSK","published":1,"read":1,"final":false,"got":"2027-01-02T03:31:43Z"}
 {"obs":15785349,"t":"2027-01-01T23:37:40Z","gs":2029,"mode":"AFSK","published":1,"read":1,"final":false,"got":"2027-01-02T03:31:43Z"}
+{"obs":15798257,"t":"2027-01-01T23:38:09Z","gs":2173,"mode":"FSK","published":1,"read":1,"final":true,"got":"2027-01-02T10:54:24Z"}
+{"obs":15785349,"t":"2027-01-01T23:37:40Z","gs":2029,"mode":"AFSK","published":1,"read":1,"final":true,"got":"2027-01-02T10:54:24Z"}

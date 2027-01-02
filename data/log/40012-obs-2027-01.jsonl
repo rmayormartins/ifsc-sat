@@ -3,3 +3,5 @@
 {"obs":15789535,"t":"2027-01-01T19:03:01Z","gs":5042,"mode":"FSK","published":1,"read":1,"final":true,"got":"2027-01-02T03:31:43Z"}
 {"obs":15795063,"t":"2027-01-01T13:47:35Z","gs":2968,"mode":"FSK","published":1,"read":1,"final":true,"got":"2027-01-02T03:31:43Z"}
 {"obs":15791999,"t":"2027-01-01T03:48:46Z","gs":2173,"mode":"FSK","published":1,"read":1,"final":true,"got":"2027-01-02T03:31:43Z"}
+{"obs":15793802,"t":"2027-01-02T08:26:52Z","gs":5042,"mode":"FSK","published":1,"read":1,"final":false,"got":"2027-01-02T10:54:24Z"}
+{"obs":15797933,"t":"2027-01-02T07:51:08Z","gs":4451,"mode":"FSK","published":1,"read":1,"final":false,"got":"2027-01-02T10:54:24Z"}

@@ -50,3 +50,4 @@
 {"obs":15769361,"t":"2026-12-31T03:19:55Z","gs":2029,"mode":"GFSK","published":11,"read":11,"final":true,"got":"2026-12-31T14:56:23Z"}
 {"obs":15741340,"t":"2026-12-27T14:31:49Z","gs":2029,"mode":"GFSK","published":1461,"read":298,"final":false,"got":"2027-01-01T09:51:17Z"}
 {"obs":15741340,"t":"2026-12-27T14:31:49Z","gs":2029,"mode":"GFSK","published":1461,"read":290,"final":false,"got":"2027-01-01T22:55:47Z"}
+{"obs":15741340,"t":"2026-12-27T14:31:49Z","gs":2029,"mode":"GFSK","published":1461,"read":288,"final":false,"got":"2027-01-02T10:54:24Z"}

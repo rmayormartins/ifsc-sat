@@ -3,3 +3,6 @@
 {"obs":15784394,"t":"2027-01-01T08:58:04Z","gs":5137,"mode":"CW","published":1,"read":1,"final":true,"got":"2027-01-01T17:47:02Z"}
 {"obs":15795885,"t":"2027-01-01T17:30:51Z","gs":2173,"mode":"CW","published":3,"read":3,"final":true,"got":"2027-01-02T03:31:43Z"}
 {"obs":15794497,"t":"2027-01-01T12:10:19Z","gs":754,"mode":"CW","published":0,"read":0,"final":true,"got":"2027-01-02T03:31:43Z"}
+{"obs":15799210,"t":"2027-01-02T02:57:50Z","gs":2173,"mode":"CW","published":2,"read":2,"final":true,"got":"2027-01-02T10:54:24Z"}
+{"obs":15790887,"t":"2027-01-01T20:15:55Z","gs":5024,"mode":"CW","published":0,"read":0,"final":true,"got":"2027-01-02T10:54:24Z"}
+{"obs":15796204,"t":"2027-01-01T18:24:01Z","gs":5437,"mode":"CW","published":1,"read":1,"final":true,"got":"2027-01-02T10:54:24Z"}

@@ -8,3 +8,7 @@
 {"obs":15793865,"t":"2027-01-01T10:36:18Z","gs":2173,"mode":"GMSK","published":6,"read":6,"final":true,"got":"2027-01-02T03:31:43Z"}
 {"obs":15790742,"t":"2027-01-01T07:33:16Z","gs":579,"mode":"GMSK","published":31,"read":31,"final":true,"got":"2027-01-02T03:31:43Z"}
 {"obs":15790746,"t":"2027-01-01T07:32:23Z","gs":2549,"mode":"GMSK","published":61,"read":61,"final":true,"got":"2027-01-02T03:31:43Z"}
+{"obs":15790750,"t":"2027-01-02T08:38:41Z","gs":2549,"mode":"GMSK","published":2,"read":2,"final":false,"got":"2027-01-02T10:54:24Z"}
+{"obs":15790744,"t":"2027-01-02T07:05:38Z","gs":579,"mode":"GMSK","published":1,"read":1,"final":false,"got":"2027-01-02T10:54:24Z"}
+{"obs":15790749,"t":"2027-01-02T07:04:37Z","gs":2549,"mode":"GMSK","published":29,"read":29,"final":false,"got":"2027-01-02T10:54:24Z"}
+{"obs":15793779,"t":"2027-01-01T18:32:39Z","gs":5263,"mode":"GMSK","published":0,"read":0,"final":true,"got":"2027-01-02T10:54:24Z"}
